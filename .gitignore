@@ -1,0 +1,17 @@
+node_modules/
+dist/
+dev-dist/
+coverage/
+playwright-report/
+test-results/
+blob-report/
+.cache/
+*.log
+.DS_Store
+Thumbs.db
+# copied from node_modules by scripts/copy-vendor.ts (OCR/ONNX runtimes, fetched on demand at runtime)
+public/vendor/
+# eval run artefacts
+eval-report.json
+.env
+.env.*

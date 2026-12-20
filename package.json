@@ -1,0 +1,59 @@
+{
+  "name": "chemistvoice-web",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Offline-first PWA for small Indian medical stores: billing + inventory with voice, invoice-photo and manual stock entry, and a hash-chained audit trail.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "node scripts/copy-vendor.ts && vite",
+    "build": "npm run typecheck && npm run eval && node scripts/copy-vendor.ts && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -p tsconfig.app.json && tsc -p tsconfig.worker.json && tsc -p tsconfig.node.json",
+    "lint": "eslint . --max-warnings=0",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "eval": "node scripts/eval.ts",
+    "eval:speech": "node scripts/eval-speech.ts",
+    "fixtures:invoices": "node scripts/gen-invoices.ts",
+    "fixtures:audio": "node scripts/gen-audio.ts",
+    "icons": "node scripts/gen-icons.ts",
+    "check": "npm run lint && npm run typecheck && npm run test"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "4.3.2",
+    "@noble/hashes": "2.5.1",
+    "@sqlite.org/sqlite-wasm": "3.55.0-build1",
+    "@tanstack/react-virtual": "3.15.4",
+    "barcode-detector": "3.2.6",
+    "jspdf": "4.2.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tesseract.js": "7.0.0",
+    "workbox-window": "7.4.1",
+    "zod": "4.6.7",
+    "zustand": "5.1.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@playwright/test": "1.66.1",
+    "@tailwindcss/vite": "4.3.5",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "eslint": "10.17.0",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "eslint-plugin-react-refresh": "0.5.8",
+    "globals": "17.15.0",
+    "tailwindcss": "4.3.5",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.76.0",
+    "vite": "8.4.4",
+    "vite-plugin-pwa": "2.0.0",
+    "vitest": "5.1.2"
+  }
+}

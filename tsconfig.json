@@ -1,0 +1,10 @@
+{
+  // Solution file for editors. Type-checking runs per project (see "typecheck" script):
+  // the UI (DOM lib) and the workers (WebWorker lib) need different global types.
+  "files": [],
+  "references": [
+    { "path": "./tsconfig.app.json" },
+    { "path": "./tsconfig.worker.json" },
+    { "path": "./tsconfig.node.json" }
+  ]
+}

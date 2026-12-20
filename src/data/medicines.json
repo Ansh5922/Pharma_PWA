@@ -1,0 +1,6855 @@
+{
+ "version": 1,
+ "generated": "scripts/build-seed.ts",
+ "count": 300,
+ "items": [
+  {
+   "sku": "DOLO-650",
+   "name": "Dolo 650",
+   "strength": "650 mg",
+   "form": "tablet",
+   "composition": "Paracetamol 650 mg",
+   "manufacturer": "Micro Labs",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "DOLO-250-SUSPENSION",
+   "name": "Dolo 250 Suspension",
+   "strength": "250 mg/5 ml",
+   "form": "suspension",
+   "composition": "Paracetamol 250 mg/5 ml",
+   "manufacturer": "Micro Labs",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "bottle",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "CALPOL-500",
+   "name": "Calpol 500",
+   "strength": "500 mg",
+   "form": "tablet",
+   "composition": "Paracetamol 500 mg",
+   "manufacturer": "GSK",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "CALPOL-650",
+   "name": "Calpol 650",
+   "strength": "650 mg",
+   "form": "tablet",
+   "composition": "Paracetamol 650 mg",
+   "manufacturer": "GSK",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "CALPOL-SYRUP",
+   "name": "Calpol Syrup",
+   "strength": "120 mg/5 ml",
+   "form": "syrup",
+   "composition": "Paracetamol 120 mg/5 ml",
+   "manufacturer": "GSK",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "bottle",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "CROCIN-ADVANCE",
+   "name": "Crocin Advance",
+   "strength": "500 mg",
+   "form": "tablet",
+   "composition": "Paracetamol 500 mg",
+   "manufacturer": "Haleon",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "CROCIN-650",
+   "name": "Crocin 650",
+   "strength": "650 mg",
+   "form": "tablet",
+   "composition": "Paracetamol 650 mg",
+   "manufacturer": "Haleon",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "CROCIN-PAIN-RELIEF",
+   "name": "Crocin Pain Relief",
+   "strength": "650 mg + 50 mg",
+   "form": "tablet",
+   "composition": "Paracetamol 650 mg + Caffeine 50 mg",
+   "manufacturer": "Haleon",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "PACIMOL-650",
+   "name": "Pacimol 650",
+   "strength": "650 mg",
+   "form": "tablet",
+   "composition": "Paracetamol 650 mg",
+   "manufacturer": "Ipca",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "COMBIFLAM",
+   "name": "Combiflam",
+   "strength": "400 mg + 325 mg",
+   "form": "tablet",
+   "composition": "Ibuprofen 400 mg + Paracetamol 325 mg",
+   "manufacturer": "Sanofi",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 20
+    },
+    {
+     "unit": "box",
+     "factor": 200
+    }
+   ],
+   "reorderLevel": 40
+  },
+  {
+   "sku": "BRUFEN-400",
+   "name": "Brufen 400",
+   "strength": "400 mg",
+   "form": "tablet",
+   "composition": "Ibuprofen 400 mg",
+   "manufacturer": "Abbott",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "ZERODOL-SP",
+   "name": "Zerodol SP",
+   "strength": "100 mg + 325 mg + 15 mg",
+   "form": "tablet",
+   "composition": "Aceclofenac 100 mg + Paracetamol 325 mg + Serratiopeptidase 15 mg",
+   "manufacturer": "Ipca",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "ZERODOL-P",
+   "name": "Zerodol P",
+   "strength": "100 mg + 325 mg",
+   "form": "tablet",
+   "composition": "Aceclofenac 100 mg + Paracetamol 325 mg",
+   "manufacturer": "Ipca",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "HIFENAC-P",
+   "name": "Hifenac P",
+   "strength": "100 mg + 325 mg",
+   "form": "tablet",
+   "composition": "Aceclofenac 100 mg + Paracetamol 325 mg",
+   "manufacturer": "Intas",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "VOVERAN-SR-100",
+   "name": "Voveran SR 100",
+   "strength": "100 mg",
+   "form": "tablet",
+   "composition": "Diclofenac Sodium 100 mg (SR)",
+   "manufacturer": "Dr. Reddy's",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "VOVERAN-50",
+   "name": "Voveran 50",
+   "strength": "50 mg",
+   "form": "tablet",
+   "composition": "Diclofenac Sodium 50 mg",
+   "manufacturer": "Dr. Reddy's",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "NISE-100",
+   "name": "Nise 100",
+   "strength": "100 mg",
+   "form": "tablet",
+   "composition": "Nimesulide 100 mg",
+   "manufacturer": "Dr. Reddy's",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "NUCOXIA-90",
+   "name": "Nucoxia 90",
+   "strength": "90 mg",
+   "form": "tablet",
+   "composition": "Etoricoxib 90 mg",
+   "manufacturer": "Zydus",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "MEFTAL-SPAS",
+   "name": "Meftal Spas",
+   "strength": "250 mg + 10 mg",
+   "form": "tablet",
+   "composition": "Mefenamic Acid 250 mg + Dicyclomine 10 mg",
+   "manufacturer": "Blue Cross",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "SARIDON",
+   "name": "Saridon",
+   "strength": "250 mg + 150 mg + 50 mg",
+   "form": "tablet",
+   "composition": "Paracetamol 250 mg + Propyphenazone 150 mg + Caffeine 50 mg",
+   "manufacturer": "Bayer",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "DISPRIN",
+   "name": "Disprin",
+   "strength": "350 mg",
+   "form": "tablet",
+   "composition": "Aspirin 350 mg",
+   "manufacturer": "Reckitt",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "MYORIL-4",
+   "name": "Myoril 4",
+   "strength": "4 mg",
+   "form": "capsule",
+   "composition": "Thiocolchicoside 4 mg",
+   "manufacturer": "Sanofi",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "capsule",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "VOLINI-GEL",
+   "name": "Volini Gel",
+   "strength": "30 g",
+   "form": "gel",
+   "composition": "Diclofenac Diethylamine 1.16% + Methyl Salicylate + Menthol + Linseed Oil",
+   "manufacturer": "Sun Pharma",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tube",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "VOLINI-SPRAY",
+   "name": "Volini Spray",
+   "strength": "40 g",
+   "form": "spray",
+   "composition": "Diclofenac Diethylamine + Methyl Salicylate + Menthol",
+   "manufacturer": "Sun Pharma",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "piece",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "MOOV-CREAM",
+   "name": "Moov Cream",
+   "strength": "50 g",
+   "form": "cream",
+   "composition": "Wintergreen Oil + Menthol + Eucalyptus Oil + Turpentine Oil",
+   "manufacturer": "Reckitt",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tube",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "IODEX-BALM",
+   "name": "Iodex Balm",
+   "strength": "40 g",
+   "form": "balm",
+   "composition": "Methyl Salicylate + Eucalyptus Oil + Turpentine Oil",
+   "manufacturer": "Haleon",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "piece",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "ZANDU-BALM",
+   "name": "Zandu Balm",
+   "strength": "8 ml",
+   "form": "balm",
+   "composition": "Menthol + Wintergreen Oil + Camphor + Eucalyptus Oil",
+   "manufacturer": "Emami",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "piece",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "VICKS-VAPORUB",
+   "name": "Vicks VapoRub",
+   "strength": "25 ml",
+   "form": "balm",
+   "composition": "Menthol + Camphor + Eucalyptus Oil",
+   "manufacturer": "P&G",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "piece",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "CETZINE",
+   "name": "Cetzine",
+   "strength": "10 mg",
+   "form": "tablet",
+   "composition": "Cetirizine 10 mg",
+   "manufacturer": "GSK",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "OKACET",
+   "name": "Okacet",
+   "strength": "10 mg",
+   "form": "tablet",
+   "composition": "Cetirizine 10 mg",
+   "manufacturer": "Cipla",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "LEVOCET",
+   "name": "Levocet",
+   "strength": "5 mg",
+   "form": "tablet",
+   "composition": "Levocetirizine 5 mg",
+   "manufacturer": "Hetero",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "LEVOCET-M",
+   "name": "Levocet M",
+   "strength": "5 mg + 10 mg",
+   "form": "tablet",
+   "composition": "Levocetirizine 5 mg + Montelukast 10 mg",
+   "manufacturer": "Hetero",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "XYZAL",
+   "name": "Xyzal",
+   "strength": "5 mg",
+   "form": "tablet",
+   "composition": "Levocetirizine 5 mg",
+   "manufacturer": "Dr. Reddy's",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "ALLEGRA-120",
+   "name": "Allegra 120",
+   "strength": "120 mg",
+   "form": "tablet",
+   "composition": "Fexofenadine 120 mg",
+   "manufacturer": "Sanofi",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "ALLEGRA-180",
+   "name": "Allegra 180",
+   "strength": "180 mg",
+   "form": "tablet",
+   "composition": "Fexofenadine 180 mg",
+   "manufacturer": "Sanofi",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "ALLEGRA-M",
+   "name": "Allegra M",
+   "strength": "120 mg + 10 mg",
+   "form": "tablet",
+   "composition": "Fexofenadine 120 mg + Montelukast 10 mg",
+   "manufacturer": "Sanofi",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "MONTAIR-LC",
+   "name": "Montair LC",
+   "strength": "10 mg + 5 mg",
+   "form": "tablet",
+   "composition": "Montelukast 10 mg + Levocetirizine 5 mg",
+   "manufacturer": "Cipla",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "MONTAIR-10",
+   "name": "Montair 10",
+   "strength": "10 mg",
+   "form": "tablet",
+   "composition": "Montelukast 10 mg",
+   "manufacturer": "Cipla",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "MONTEK-LC",
+   "name": "Montek LC",
+   "strength": "10 mg + 5 mg",
+   "form": "tablet",
+   "composition": "Montelukast 10 mg + Levocetirizine 5 mg",
+   "manufacturer": "Sun Pharma",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "TELEKAST-L",
+   "name": "Telekast L",
+   "strength": "10 mg + 5 mg",
+   "form": "tablet",
+   "composition": "Montelukast 10 mg + Levocetirizine 5 mg",
+   "manufacturer": "Lupin",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "AVIL-25",
+   "name": "Avil 25",
+   "strength": "25 mg",
+   "form": "tablet",
+   "composition": "Pheniramine Maleate 25 mg",
+   "manufacturer": "Sanofi",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "SINAREST",
+   "name": "Sinarest",
+   "strength": "500 mg + 10 mg + 2 mg + 30 mg",
+   "form": "tablet",
+   "composition": "Paracetamol 500 mg + Phenylephrine 10 mg + Chlorpheniramine 2 mg + Caffeine 30 mg",
+   "manufacturer": "Centaur",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "CHESTON-COLD",
+   "name": "Cheston Cold",
+   "strength": "5 mg + 325 mg + 5 mg",
+   "form": "tablet",
+   "composition": "Cetirizine 5 mg + Paracetamol 325 mg + Phenylephrine 5 mg",
+   "manufacturer": "Cipla",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "VICKS-ACTION-500-ADVANCED",
+   "name": "Vicks Action 500 Advanced",
+   "strength": "500 mg + 10 mg + 30 mg",
+   "form": "tablet",
+   "composition": "Paracetamol 500 mg + Phenylephrine 10 mg + Caffeine 30 mg",
+   "manufacturer": "P&G",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "CROCIN-COLD-AND-FLU-MAX",
+   "name": "Crocin Cold and Flu Max",
+   "strength": "500 mg + 10 mg + 2 mg",
+   "form": "tablet",
+   "composition": "Paracetamol 500 mg + Phenylephrine 10 mg + Chlorpheniramine 2 mg",
+   "manufacturer": "Haleon",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "BENADRYL-COUGH-FORMULA",
+   "name": "Benadryl Cough Formula",
+   "strength": "150 ml",
+   "form": "syrup",
+   "composition": "Diphenhydramine 14.08 mg + Ammonium Chloride 138 mg + Sodium Citrate 57.03 mg + Menthol 1.14 mg per 5 ml",
+   "manufacturer": "Kenvue",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "bottle",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "ASCORIL-LS",
+   "name": "Ascoril LS",
+   "strength": "100 ml",
+   "form": "syrup",
+   "composition": "Ambroxol 30 mg + Levosalbutamol 1 mg + Guaifenesin 50 mg per 10 ml",
+   "manufacturer": "Glenmark",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "bottle",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "ASCORIL-D-PLUS",
+   "name": "Ascoril D Plus",
+   "strength": "100 ml",
+   "form": "syrup",
+   "composition": "Dextromethorphan + Phenylephrine + Chlorpheniramine",
+   "manufacturer": "Glenmark",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "bottle",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "GRILINCTUS",
+   "name": "Grilinctus",
+   "strength": "100 ml",
+   "form": "syrup",
+   "composition": "Dextromethorphan + Chlorpheniramine + Guaifenesin + Ammonium Chloride",
+   "manufacturer": "Franco-Indian",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "bottle",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "HONITUS-SYRUP",
+   "name": "Honitus Syrup",
+   "strength": "100 ml",
+   "form": "syrup",
+   "composition": "Tulsi + Mulethi + Banafsha + Honey (Ayurvedic)",
+   "manufacturer": "Dabur",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "bottle",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "KOFLET-SYRUP",
+   "name": "Koflet Syrup",
+   "strength": "100 ml",
+   "form": "syrup",
+   "composition": "Vasaka + Licorice + Honey (Ayurvedic)",
+   "manufacturer": "Himalaya",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "bottle",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "MUCINAC-600",
+   "name": "Mucinac 600",
+   "strength": "600 mg",
+   "form": "tablet",
+   "composition": "Acetylcysteine 600 mg",
+   "manufacturer": "Cipla",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "STREPSILS-ORANGE",
+   "name": "Strepsils Orange",
+   "strength": "0.6 mg + 1.2 mg",
+   "form": "lozenge",
+   "composition": "Amylmetacresol 0.6 mg + Dichlorobenzyl Alcohol 1.2 mg",
+   "manufacturer": "Reckitt",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 8
+    },
+    {
+     "unit": "box",
+     "factor": 200
+    }
+   ],
+   "reorderLevel": 16
+  },
+  {
+   "sku": "ASTHALIN-INHALER",
+   "name": "Asthalin Inhaler",
+   "strength": "100 mcg",
+   "form": "inhaler",
+   "composition": "Salbutamol 100 mcg per dose",
+   "manufacturer": "Cipla",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "piece",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "ASTHALIN-4",
+   "name": "Asthalin 4",
+   "strength": "4 mg",
+   "form": "tablet",
+   "composition": "Salbutamol 4 mg",
+   "manufacturer": "Cipla",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "LEVOLIN-INHALER",
+   "name": "Levolin Inhaler",
+   "strength": "50 mcg",
+   "form": "inhaler",
+   "composition": "Levosalbutamol 50 mcg per dose",
+   "manufacturer": "Cipla",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "piece",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "BUDECORT-200-INHALER",
+   "name": "Budecort 200 Inhaler",
+   "strength": "200 mcg",
+   "form": "inhaler",
+   "composition": "Budesonide 200 mcg per dose",
+   "manufacturer": "Cipla",
+   "hsn": "300432",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "piece",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "FORACORT-200-INHALER",
+   "name": "Foracort 200 Inhaler",
+   "strength": "6 mcg + 200 mcg",
+   "form": "inhaler",
+   "composition": "Formoterol 6 mcg + Budesonide 200 mcg per dose",
+   "manufacturer": "Cipla",
+   "hsn": "300432",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "piece",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "SEROFLO-250-INHALER",
+   "name": "Seroflo 250 Inhaler",
+   "strength": "25 mcg + 250 mcg",
+   "form": "inhaler",
+   "composition": "Salmeterol 25 mcg + Fluticasone 250 mcg per dose",
+   "manufacturer": "Cipla",
+   "hsn": "300432",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "piece",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "DUOLIN-RESPULES",
+   "name": "Duolin Respules",
+   "strength": "1.25 mg + 500 mcg",
+   "form": "respules",
+   "composition": "Levosalbutamol 1.25 mg + Ipratropium 500 mcg per 2.5 ml",
+   "manufacturer": "Cipla",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "respule",
+     "factor": 1
+    },
+    {
+     "unit": "box",
+     "factor": 20
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "DERIPHYLLIN-RETARD-150",
+   "name": "Deriphyllin Retard 150",
+   "strength": "150 mg",
+   "form": "tablet",
+   "composition": "Etofylline 115 mg + Theophylline 35 mg",
+   "manufacturer": "Zydus",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "OTRIVIN-ADULT-NASAL-SPRAY",
+   "name": "Otrivin Adult Nasal Spray",
+   "strength": "0.1%",
+   "form": "nasal spray",
+   "composition": "Xylometazoline 0.1%",
+   "manufacturer": "Haleon",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "bottle",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "OTRIVIN-PAEDIATRIC-NASAL-DROPS",
+   "name": "Otrivin Paediatric Nasal Drops",
+   "strength": "0.05%",
+   "form": "nasal drops",
+   "composition": "Xylometazoline 0.05%",
+   "manufacturer": "Haleon",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "bottle",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "NASIVION-NASAL-DROPS",
+   "name": "Nasivion Nasal Drops",
+   "strength": "0.05%",
+   "form": "nasal drops",
+   "composition": "Oxymetazoline 0.05%",
+   "manufacturer": "P&G",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "bottle",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "FLOMIST-NASAL-SPRAY",
+   "name": "Flomist Nasal Spray",
+   "strength": "50 mcg",
+   "form": "nasal spray",
+   "composition": "Fluticasone Propionate 50 mcg per spray",
+   "manufacturer": "Cipla",
+   "hsn": "300432",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "bottle",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "NASOCLEAR-NASAL-SPRAY",
+   "name": "Nasoclear Nasal Spray",
+   "strength": "0.65%",
+   "form": "nasal spray",
+   "composition": "Sodium Chloride 0.65%",
+   "manufacturer": "Cipla",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "bottle",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "AUGMENTIN-625-DUO",
+   "name": "Augmentin 625 Duo",
+   "strength": "500 mg + 125 mg",
+   "form": "tablet",
+   "composition": "Amoxicillin 500 mg + Clavulanic Acid 125 mg",
+   "manufacturer": "GSK",
+   "hsn": "300410",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "AUGMENTIN-DUO-SYRUP",
+   "name": "Augmentin Duo Syrup",
+   "strength": "30 ml",
+   "form": "suspension",
+   "composition": "Amoxicillin 200 mg + Clavulanic Acid 28.5 mg per 5 ml",
+   "manufacturer": "GSK",
+   "hsn": "300410",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "bottle",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "CLAVAM-625",
+   "name": "Clavam 625",
+   "strength": "500 mg + 125 mg",
+   "form": "tablet",
+   "composition": "Amoxicillin 500 mg + Clavulanic Acid 125 mg",
+   "manufacturer": "Alkem",
+   "hsn": "300410",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "MOXIKIND-CV-625",
+   "name": "Moxikind CV 625",
+   "strength": "500 mg + 125 mg",
+   "form": "tablet",
+   "composition": "Amoxicillin 500 mg + Clavulanic Acid 125 mg",
+   "manufacturer": "Mankind",
+   "hsn": "300410",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "MOX-500",
+   "name": "Mox 500",
+   "strength": "500 mg",
+   "form": "capsule",
+   "composition": "Amoxicillin 500 mg",
+   "manufacturer": "Sun Pharma",
+   "hsn": "300410",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "capsule",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "NOVAMOX-500",
+   "name": "Novamox 500",
+   "strength": "500 mg",
+   "form": "capsule",
+   "composition": "Amoxicillin 500 mg",
+   "manufacturer": "Cipla",
+   "hsn": "300410",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "capsule",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "AZITHRAL-500",
+   "name": "Azithral 500",
+   "strength": "500 mg",
+   "form": "tablet",
+   "composition": "Azithromycin 500 mg",
+   "manufacturer": "Alembic",
+   "hsn": "300420",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 3
+    },
+    {
+     "unit": "box",
+     "factor": 30
+    }
+   ],
+   "reorderLevel": 6
+  },
+  {
+   "sku": "AZITHRAL-250",
+   "name": "Azithral 250",
+   "strength": "250 mg",
+   "form": "tablet",
+   "composition": "Azithromycin 250 mg",
+   "manufacturer": "Alembic",
+   "hsn": "300420",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 6
+    },
+    {
+     "unit": "box",
+     "factor": 60
+    }
+   ],
+   "reorderLevel": 12
+  },
+  {
+   "sku": "AZITHRAL-LIQUID",
+   "name": "Azithral Liquid",
+   "strength": "200 mg/5 ml",
+   "form": "suspension",
+   "composition": "Azithromycin 200 mg/5 ml",
+   "manufacturer": "Alembic",
+   "hsn": "300420",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "bottle",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "AZEE-500",
+   "name": "Azee 500",
+   "strength": "500 mg",
+   "form": "tablet",
+   "composition": "Azithromycin 500 mg",
+   "manufacturer": "Cipla",
+   "hsn": "300420",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 3
+    },
+    {
+     "unit": "box",
+     "factor": 30
+    }
+   ],
+   "reorderLevel": 6
+  },
+  {
+   "sku": "TAXIM-O-200",
+   "name": "Taxim-O 200",
+   "strength": "200 mg",
+   "form": "tablet",
+   "composition": "Cefixime 200 mg",
+   "manufacturer": "Alkem",
+   "hsn": "300420",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "TAXIM-1-G-INJECTION",
+   "name": "Taxim 1 g Injection",
+   "strength": "1 g",
+   "form": "injection",
+   "composition": "Cefotaxime 1 g",
+   "manufacturer": "Alkem",
+   "hsn": "300420",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "vial",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "ZIFI-200",
+   "name": "Zifi 200",
+   "strength": "200 mg",
+   "form": "tablet",
+   "composition": "Cefixime 200 mg",
+   "manufacturer": "FDC",
+   "hsn": "300420",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "MAHACEF-200",
+   "name": "Mahacef 200",
+   "strength": "200 mg",
+   "form": "tablet",
+   "composition": "Cefixime 200 mg",
+   "manufacturer": "Mankind",
+   "hsn": "300420",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "CEPODEM-200",
+   "name": "Cepodem 200",
+   "strength": "200 mg",
+   "form": "tablet",
+   "composition": "Cefpodoxime 200 mg",
+   "manufacturer": "Sun Pharma",
+   "hsn": "300420",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "CEFTUM-500",
+   "name": "Ceftum 500",
+   "strength": "500 mg",
+   "form": "tablet",
+   "composition": "Cefuroxime Axetil 500 mg",
+   "manufacturer": "GSK",
+   "hsn": "300420",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "SPORIDEX-500",
+   "name": "Sporidex 500",
+   "strength": "500 mg",
+   "form": "capsule",
+   "composition": "Cephalexin 500 mg",
+   "manufacturer": "Sun Pharma",
+   "hsn": "300420",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "capsule",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "MONOCEF-1-G-INJECTION",
+   "name": "Monocef 1 g Injection",
+   "strength": "1 g",
+   "form": "injection",
+   "composition": "Ceftriaxone 1 g",
+   "manufacturer": "Aristo",
+   "hsn": "300420",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "vial",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "CIPLOX-500",
+   "name": "Ciplox 500",
+   "strength": "500 mg",
+   "form": "tablet",
+   "composition": "Ciprofloxacin 500 mg",
+   "manufacturer": "Cipla",
+   "hsn": "300420",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "CIFRAN-500",
+   "name": "Cifran 500",
+   "strength": "500 mg",
+   "form": "tablet",
+   "composition": "Ciprofloxacin 500 mg",
+   "manufacturer": "Sun Pharma",
+   "hsn": "300420",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "NORFLOX-400",
+   "name": "Norflox 400",
+   "strength": "400 mg",
+   "form": "tablet",
+   "composition": "Norfloxacin 400 mg",
+   "manufacturer": "Cipla",
+   "hsn": "300420",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "NORFLOX-TZ",
+   "name": "Norflox TZ",
+   "strength": "400 mg + 600 mg",
+   "form": "tablet",
+   "composition": "Norfloxacin 400 mg + Tinidazole 600 mg",
+   "manufacturer": "Cipla",
+   "hsn": "300420",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "OFLOX-200",
+   "name": "Oflox 200",
+   "strength": "200 mg",
+   "form": "tablet",
+   "composition": "Ofloxacin 200 mg",
+   "manufacturer": "Cipla",
+   "hsn": "300420",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "O2-TABLET",
+   "name": "O2 Tablet",
+   "strength": "200 mg + 500 mg",
+   "form": "tablet",
+   "composition": "Ofloxacin 200 mg + Ornidazole 500 mg",
+   "manufacturer": "Medley",
+   "hsn": "300420",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "LEVOFLOX-500",
+   "name": "Levoflox 500",
+   "strength": "500 mg",
+   "form": "tablet",
+   "composition": "Levofloxacin 500 mg",
+   "manufacturer": "Cipla",
+   "hsn": "300420",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "DOXY-1-L-DR-FORTE",
+   "name": "Doxy 1 L-DR Forte",
+   "strength": "100 mg",
+   "form": "capsule",
+   "composition": "Doxycycline 100 mg + Lactic Acid Bacillus",
+   "manufacturer": "USV",
+   "hsn": "300420",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "capsule",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "METROGYL-400",
+   "name": "Metrogyl 400",
+   "strength": "400 mg",
+   "form": "tablet",
+   "composition": "Metronidazole 400 mg",
+   "manufacturer": "J B Chemicals",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "FLAGYL-400",
+   "name": "Flagyl 400",
+   "strength": "400 mg",
+   "form": "tablet",
+   "composition": "Metronidazole 400 mg",
+   "manufacturer": "Abbott",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "NIFTRAN-100",
+   "name": "Niftran 100",
+   "strength": "100 mg",
+   "form": "capsule",
+   "composition": "Nitrofurantoin 100 mg",
+   "manufacturer": "Sun Pharma",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "capsule",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "GENTICYN-80-INJECTION",
+   "name": "Genticyn 80 Injection",
+   "strength": "80 mg/2 ml",
+   "form": "injection",
+   "composition": "Gentamicin 80 mg/2 ml",
+   "manufacturer": "Abbott",
+   "hsn": "300420",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "ampoule",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "FORCAN-150",
+   "name": "Forcan 150",
+   "strength": "150 mg",
+   "form": "tablet",
+   "composition": "Fluconazole 150 mg",
+   "manufacturer": "Cipla",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "box",
+     "factor": 10
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "ZOCON-150",
+   "name": "Zocon 150",
+   "strength": "150 mg",
+   "form": "tablet",
+   "composition": "Fluconazole 150 mg",
+   "manufacturer": "FDC",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "box",
+     "factor": 10
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "ITASPOR-100",
+   "name": "Itaspor 100",
+   "strength": "100 mg",
+   "form": "capsule",
+   "composition": "Itraconazole 100 mg",
+   "manufacturer": "Intas",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "capsule",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 4
+    },
+    {
+     "unit": "box",
+     "factor": 40
+    }
+   ],
+   "reorderLevel": 8
+  },
+  {
+   "sku": "TERBICIP-250",
+   "name": "Terbicip 250",
+   "strength": "250 mg",
+   "form": "tablet",
+   "composition": "Terbinafine 250 mg",
+   "manufacturer": "Cipla",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 7
+    },
+    {
+     "unit": "box",
+     "factor": 70
+    }
+   ],
+   "reorderLevel": 14
+  },
+  {
+   "sku": "CANDID-CREAM",
+   "name": "Candid Cream",
+   "strength": "1%",
+   "form": "cream",
+   "composition": "Clotrimazole 1%",
+   "manufacturer": "Glenmark",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tube",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "CANDID-B-CREAM",
+   "name": "Candid B Cream",
+   "strength": "1% + 0.025%",
+   "form": "cream",
+   "composition": "Clotrimazole 1% + Beclomethasone 0.025%",
+   "manufacturer": "Glenmark",
+   "hsn": "300432",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tube",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "CANDID-DUSTING-POWDER",
+   "name": "Candid Dusting Powder",
+   "strength": "1%",
+   "form": "powder",
+   "composition": "Clotrimazole 1%",
+   "manufacturer": "Glenmark",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "piece",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "CANDID-V6",
+   "name": "Candid V6",
+   "strength": "100 mg",
+   "form": "vaginal tablet",
+   "composition": "Clotrimazole 100 mg",
+   "manufacturer": "Glenmark",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 6
+    }
+   ],
+   "reorderLevel": 12
+  },
+  {
+   "sku": "LULIFIN-CREAM",
+   "name": "Lulifin Cream",
+   "strength": "1%",
+   "form": "cream",
+   "composition": "Luliconazole 1%",
+   "manufacturer": "Sun Pharma",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tube",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "ZENTEL",
+   "name": "Zentel",
+   "strength": "400 mg",
+   "form": "tablet",
+   "composition": "Albendazole 400 mg",
+   "manufacturer": "GSK",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "box",
+     "factor": 10
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "BANDY-PLUS",
+   "name": "Bandy Plus",
+   "strength": "400 mg + 6 mg",
+   "form": "tablet",
+   "composition": "Albendazole 400 mg + Ivermectin 6 mg",
+   "manufacturer": "Mankind",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "box",
+     "factor": 10
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "IVERMECTOL-12",
+   "name": "Ivermectol 12",
+   "strength": "12 mg",
+   "form": "tablet",
+   "composition": "Ivermectin 12 mg",
+   "manufacturer": "Sun Pharma",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "box",
+     "factor": 10
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "ACIVIR-400-DT",
+   "name": "Acivir 400 DT",
+   "strength": "400 mg",
+   "form": "tablet",
+   "composition": "Acyclovir 400 mg",
+   "manufacturer": "Cipla",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 5
+    },
+    {
+     "unit": "box",
+     "factor": 50
+    }
+   ],
+   "reorderLevel": 10
+  },
+  {
+   "sku": "HCQS-200",
+   "name": "HCQS 200",
+   "strength": "200 mg",
+   "form": "tablet",
+   "composition": "Hydroxychloroquine 200 mg",
+   "manufacturer": "Ipca",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "PAN-40",
+   "name": "Pan 40",
+   "strength": "40 mg",
+   "form": "tablet",
+   "composition": "Pantoprazole 40 mg",
+   "manufacturer": "Alkem",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "PAN-20",
+   "name": "Pan 20",
+   "strength": "20 mg",
+   "form": "tablet",
+   "composition": "Pantoprazole 20 mg",
+   "manufacturer": "Alkem",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "PAN-D",
+   "name": "Pan D",
+   "strength": "40 mg + 30 mg",
+   "form": "capsule",
+   "composition": "Pantoprazole 40 mg + Domperidone 30 mg (SR)",
+   "manufacturer": "Alkem",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "capsule",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "PANTOCID-40",
+   "name": "Pantocid 40",
+   "strength": "40 mg",
+   "form": "tablet",
+   "composition": "Pantoprazole 40 mg",
+   "manufacturer": "Sun Pharma",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "PANTOCID-DSR",
+   "name": "Pantocid DSR",
+   "strength": "40 mg + 30 mg",
+   "form": "capsule",
+   "composition": "Pantoprazole 40 mg + Domperidone 30 mg (SR)",
+   "manufacturer": "Sun Pharma",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "capsule",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "PANTOP-40",
+   "name": "Pantop 40",
+   "strength": "40 mg",
+   "form": "tablet",
+   "composition": "Pantoprazole 40 mg",
+   "manufacturer": "Aristo",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "RAZO-20",
+   "name": "Razo 20",
+   "strength": "20 mg",
+   "form": "tablet",
+   "composition": "Rabeprazole 20 mg",
+   "manufacturer": "Dr. Reddy's",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "RAZO-D",
+   "name": "Razo D",
+   "strength": "20 mg + 30 mg",
+   "form": "capsule",
+   "composition": "Rabeprazole 20 mg + Domperidone 30 mg (SR)",
+   "manufacturer": "Dr. Reddy's",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "capsule",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "RABLET-20",
+   "name": "Rablet 20",
+   "strength": "20 mg",
+   "form": "tablet",
+   "composition": "Rabeprazole 20 mg",
+   "manufacturer": "Lupin",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "OMEZ-20",
+   "name": "Omez 20",
+   "strength": "20 mg",
+   "form": "capsule",
+   "composition": "Omeprazole 20 mg",
+   "manufacturer": "Dr. Reddy's",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "capsule",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 20
+    },
+    {
+     "unit": "box",
+     "factor": 200
+    }
+   ],
+   "reorderLevel": 40
+  },
+  {
+   "sku": "OMEZ-D",
+   "name": "Omez D",
+   "strength": "20 mg + 10 mg",
+   "form": "capsule",
+   "composition": "Omeprazole 20 mg + Domperidone 10 mg",
+   "manufacturer": "Dr. Reddy's",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "capsule",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "NEXPRO-40",
+   "name": "Nexpro 40",
+   "strength": "40 mg",
+   "form": "tablet",
+   "composition": "Esomeprazole 40 mg",
+   "manufacturer": "Torrent",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "FAMOCID-40",
+   "name": "Famocid 40",
+   "strength": "40 mg",
+   "form": "tablet",
+   "composition": "Famotidine 40 mg",
+   "manufacturer": "Sun Pharma",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 14
+    },
+    {
+     "unit": "box",
+     "factor": 140
+    }
+   ],
+   "reorderLevel": 28
+  },
+  {
+   "sku": "DIGENE-GEL-MINT",
+   "name": "Digene Gel Mint",
+   "strength": "200 ml",
+   "form": "suspension",
+   "composition": "Magnesium Hydroxide + Aluminium Hydroxide + Simethicone",
+   "manufacturer": "Abbott",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "bottle",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "DIGENE-TABLET",
+   "name": "Digene Tablet",
+   "strength": "chewable",
+   "form": "tablet",
+   "composition": "Magnesium Aluminium Silicate + Magnesium Hydroxide + Aluminium Hydroxide + Simethicone",
+   "manufacturer": "Abbott",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "GELUSIL-MPS",
+   "name": "Gelusil MPS",
+   "strength": "200 ml",
+   "form": "suspension",
+   "composition": "Aluminium Hydroxide + Magnesium Hydroxide + Simethicone",
+   "manufacturer": "Pfizer",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "bottle",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "MUCAINE-GEL",
+   "name": "Mucaine Gel",
+   "strength": "200 ml",
+   "form": "suspension",
+   "composition": "Aluminium Hydroxide + Magnesium Hydroxide + Oxetacaine",
+   "manufacturer": "Pfizer",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "bottle",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "ENO-FRUIT-SALT",
+   "name": "Eno Fruit Salt",
+   "strength": "5 g",
+   "form": "sachet",
+   "composition": "Sodium Bicarbonate + Citric Acid + Sodium Carbonate",
+   "manufacturer": "Haleon",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "sachet",
+     "factor": 1
+    },
+    {
+     "unit": "box",
+     "factor": 30
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "EMESET-4",
+   "name": "Emeset 4",
+   "strength": "4 mg",
+   "form": "tablet",
+   "composition": "Ondansetron 4 mg",
+   "manufacturer": "Cipla",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "ONDEM-4",
+   "name": "Ondem 4",
+   "strength": "4 mg",
+   "form": "tablet",
+   "composition": "Ondansetron 4 mg",
+   "manufacturer": "Alkem",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "VOMIKIND-4",
+   "name": "Vomikind 4",
+   "strength": "4 mg",
+   "form": "tablet",
+   "composition": "Ondansetron 4 mg",
+   "manufacturer": "Mankind",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "DOMSTAL-10",
+   "name": "Domstal 10",
+   "strength": "10 mg",
+   "form": "tablet",
+   "composition": "Domperidone 10 mg",
+   "manufacturer": "Torrent",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "PERINORM",
+   "name": "Perinorm",
+   "strength": "10 mg",
+   "form": "tablet",
+   "composition": "Metoclopramide 10 mg",
+   "manufacturer": "Ipca",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "CYCLOPAM",
+   "name": "Cyclopam",
+   "strength": "20 mg + 500 mg",
+   "form": "tablet",
+   "composition": "Dicyclomine 20 mg + Paracetamol 500 mg",
+   "manufacturer": "Indoco",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "DROTIN-40",
+   "name": "Drotin 40",
+   "strength": "40 mg",
+   "form": "tablet",
+   "composition": "Drotaverine 40 mg",
+   "manufacturer": "Walter Bushnell",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "DROTIN-DS",
+   "name": "Drotin DS",
+   "strength": "80 mg",
+   "form": "tablet",
+   "composition": "Drotaverine 80 mg",
+   "manufacturer": "Walter Bushnell",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "SPORLAC-DS",
+   "name": "Sporlac DS",
+   "strength": "120 million spores",
+   "form": "tablet",
+   "composition": "Lactic Acid Bacillus 120 million spores",
+   "manufacturer": "Sanzyme",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "ECONORM-SACHET",
+   "name": "Econorm Sachet",
+   "strength": "250 mg",
+   "form": "sachet",
+   "composition": "Saccharomyces boulardii 250 mg",
+   "manufacturer": "Dr. Reddy's",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "sachet",
+     "factor": 1
+    },
+    {
+     "unit": "box",
+     "factor": 10
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "ENTEROGERMINA",
+   "name": "Enterogermina",
+   "strength": "2 billion spores/5 ml",
+   "form": "suspension",
+   "composition": "Bacillus clausii 2 billion spores per 5 ml",
+   "manufacturer": "Sanofi",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "bottle",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "VIZYLAC",
+   "name": "Vizylac",
+   "strength": "probiotic",
+   "form": "capsule",
+   "composition": "Lactic Acid Bacillus",
+   "manufacturer": "Unichem",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "capsule",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "ELECTRAL-POWDER",
+   "name": "Electral Powder",
+   "strength": "21.8 g",
+   "form": "sachet",
+   "composition": "Oral Rehydration Salts (WHO formula)",
+   "manufacturer": "FDC",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "sachet",
+     "factor": 1
+    },
+    {
+     "unit": "box",
+     "factor": 30
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "CREMAFFIN-PLUS",
+   "name": "Cremaffin Plus",
+   "strength": "225 ml",
+   "form": "syrup",
+   "composition": "Liquid Paraffin + Milk of Magnesia + Sodium Picosulfate",
+   "manufacturer": "Abbott",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "bottle",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "DULCOLAX-5",
+   "name": "Dulcolax 5",
+   "strength": "5 mg",
+   "form": "tablet",
+   "composition": "Bisacodyl 5 mg",
+   "manufacturer": "Sanofi",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "DUPHALAC",
+   "name": "Duphalac",
+   "strength": "200 ml",
+   "form": "syrup",
+   "composition": "Lactulose 10 g/15 ml",
+   "manufacturer": "Abbott",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "bottle",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "ELDOPER",
+   "name": "Eldoper",
+   "strength": "2 mg",
+   "form": "capsule",
+   "composition": "Loperamide 2 mg",
+   "manufacturer": "Micro Labs",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "capsule",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "UDILIV-300",
+   "name": "Udiliv 300",
+   "strength": "300 mg",
+   "form": "tablet",
+   "composition": "Ursodeoxycholic Acid 300 mg",
+   "manufacturer": "Abbott",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "PUDIN-HARA-PEARLS",
+   "name": "Pudin Hara Pearls",
+   "strength": "mint oil",
+   "form": "capsule",
+   "composition": "Pudina Satva (Mint Oil) (Ayurvedic)",
+   "manufacturer": "Dabur",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "capsule",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "LIV-52",
+   "name": "Liv 52",
+   "strength": "herbal",
+   "form": "tablet",
+   "composition": "Himsra + Kasani + Mandur Bhasma (Ayurvedic)",
+   "manufacturer": "Himalaya",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "bottle",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 200
+  },
+  {
+   "sku": "LIV-52-SYRUP",
+   "name": "Liv 52 Syrup",
+   "strength": "200 ml",
+   "form": "syrup",
+   "composition": "Herbal liver tonic (Ayurvedic)",
+   "manufacturer": "Himalaya",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "bottle",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "ARISTOZYME",
+   "name": "Aristozyme",
+   "strength": "200 ml",
+   "form": "syrup",
+   "composition": "Fungal Diastase + Pepsin",
+   "manufacturer": "Aristo",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "bottle",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "UNIENZYME",
+   "name": "Unienzyme",
+   "strength": "enzyme",
+   "form": "tablet",
+   "composition": "Fungal Diastase + Papain + Activated Charcoal",
+   "manufacturer": "Unichem",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "GLYCOMET-500",
+   "name": "Glycomet 500",
+   "strength": "500 mg",
+   "form": "tablet",
+   "composition": "Metformin 500 mg",
+   "manufacturer": "USV",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 20
+    },
+    {
+     "unit": "box",
+     "factor": 200
+    }
+   ],
+   "reorderLevel": 40
+  },
+  {
+   "sku": "GLYCOMET-850",
+   "name": "Glycomet 850",
+   "strength": "850 mg",
+   "form": "tablet",
+   "composition": "Metformin 850 mg",
+   "manufacturer": "USV",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 20
+    },
+    {
+     "unit": "box",
+     "factor": 200
+    }
+   ],
+   "reorderLevel": 40
+  },
+  {
+   "sku": "GLYCOMET-GP-1",
+   "name": "Glycomet GP 1",
+   "strength": "1 mg + 500 mg",
+   "form": "tablet",
+   "composition": "Glimepiride 1 mg + Metformin 500 mg (SR)",
+   "manufacturer": "USV",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "GLYCOMET-GP-2",
+   "name": "Glycomet GP 2",
+   "strength": "2 mg + 500 mg",
+   "form": "tablet",
+   "composition": "Glimepiride 2 mg + Metformin 500 mg (SR)",
+   "manufacturer": "USV",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "GLIMISAVE-M1",
+   "name": "Glimisave M1",
+   "strength": "1 mg + 500 mg",
+   "form": "tablet",
+   "composition": "Glimepiride 1 mg + Metformin 500 mg",
+   "manufacturer": "Eris",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "GLIMISAVE-M2",
+   "name": "Glimisave M2",
+   "strength": "2 mg + 500 mg",
+   "form": "tablet",
+   "composition": "Glimepiride 2 mg + Metformin 500 mg",
+   "manufacturer": "Eris",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "AMARYL-1",
+   "name": "Amaryl 1",
+   "strength": "1 mg",
+   "form": "tablet",
+   "composition": "Glimepiride 1 mg",
+   "manufacturer": "Sanofi",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 30
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 60
+  },
+  {
+   "sku": "AMARYL-2",
+   "name": "Amaryl 2",
+   "strength": "2 mg",
+   "form": "tablet",
+   "composition": "Glimepiride 2 mg",
+   "manufacturer": "Sanofi",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 30
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 60
+  },
+  {
+   "sku": "AMARYL-M-1",
+   "name": "Amaryl M 1",
+   "strength": "1 mg + 500 mg",
+   "form": "tablet",
+   "composition": "Glimepiride 1 mg + Metformin 500 mg (SR)",
+   "manufacturer": "Sanofi",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "JANUMET-50-500",
+   "name": "Janumet 50/500",
+   "strength": "50 mg + 500 mg",
+   "form": "tablet",
+   "composition": "Sitagliptin 50 mg + Metformin 500 mg",
+   "manufacturer": "MSD",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 60
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "JANUVIA-100",
+   "name": "Januvia 100",
+   "strength": "100 mg",
+   "form": "tablet",
+   "composition": "Sitagliptin 100 mg",
+   "manufacturer": "MSD",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 7
+    },
+    {
+     "unit": "box",
+     "factor": 28
+    }
+   ],
+   "reorderLevel": 14
+  },
+  {
+   "sku": "GALVUS-MET-50-500",
+   "name": "Galvus Met 50/500",
+   "strength": "50 mg + 500 mg",
+   "form": "tablet",
+   "composition": "Vildagliptin 50 mg + Metformin 500 mg",
+   "manufacturer": "Novartis",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 60
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "TRAJENTA-5",
+   "name": "Trajenta 5",
+   "strength": "5 mg",
+   "form": "tablet",
+   "composition": "Linagliptin 5 mg",
+   "manufacturer": "Boehringer Ingelheim",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 30
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "FORXIGA-10",
+   "name": "Forxiga 10",
+   "strength": "10 mg",
+   "form": "tablet",
+   "composition": "Dapagliflozin 10 mg",
+   "manufacturer": "AstraZeneca",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 14
+    },
+    {
+     "unit": "box",
+     "factor": 28
+    }
+   ],
+   "reorderLevel": 28
+  },
+  {
+   "sku": "JARDIANCE-10",
+   "name": "Jardiance 10",
+   "strength": "10 mg",
+   "form": "tablet",
+   "composition": "Empagliflozin 10 mg",
+   "manufacturer": "Boehringer Ingelheim",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 30
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "JARDIANCE-25",
+   "name": "Jardiance 25",
+   "strength": "25 mg",
+   "form": "tablet",
+   "composition": "Empagliflozin 25 mg",
+   "manufacturer": "Boehringer Ingelheim",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 30
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "DIAMICRON-XR-60",
+   "name": "Diamicron XR 60",
+   "strength": "60 mg",
+   "form": "tablet",
+   "composition": "Gliclazide 60 mg (MR)",
+   "manufacturer": "Serdia",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "VOLIX-0-3",
+   "name": "Volix 0.3",
+   "strength": "0.3 mg",
+   "form": "tablet",
+   "composition": "Voglibose 0.3 mg",
+   "manufacturer": "Sun Pharma",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "HUMINSULIN-R-40-IU",
+   "name": "Huminsulin R 40 IU",
+   "strength": "40 IU/ml",
+   "form": "injection",
+   "composition": "Human Insulin (Regular) 40 IU/ml, 10 ml",
+   "manufacturer": "Eli Lilly",
+   "hsn": "300431",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "vial",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "HUMINSULIN-30-70-40-IU",
+   "name": "Huminsulin 30/70 40 IU",
+   "strength": "40 IU/ml",
+   "form": "injection",
+   "composition": "Human Insulin 30% Regular + 70% NPH 40 IU/ml, 10 ml",
+   "manufacturer": "Eli Lilly",
+   "hsn": "300431",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "vial",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "HUMAN-MIXTARD-30-40-IU",
+   "name": "Human Mixtard 30 40 IU",
+   "strength": "40 IU/ml",
+   "form": "injection",
+   "composition": "Human Insulin 30% Soluble + 70% Isophane 40 IU/ml, 10 ml",
+   "manufacturer": "Novo Nordisk",
+   "hsn": "300431",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "vial",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "LANTUS-SOLOSTAR",
+   "name": "Lantus Solostar",
+   "strength": "100 IU/ml",
+   "form": "injection",
+   "composition": "Insulin Glargine 100 IU/ml, 3 ml pen",
+   "manufacturer": "Sanofi",
+   "hsn": "300431",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "piece",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "ACCU-CHEK-ACTIVE-STRIPS",
+   "name": "Accu-Chek Active Strips",
+   "strength": "50 strips",
+   "form": "test strips",
+   "composition": "Blood glucose test strips",
+   "manufacturer": "Roche",
+   "hsn": "382200",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "pack",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "ONETOUCH-SELECT-PLUS-STRIPS",
+   "name": "OneTouch Select Plus Strips",
+   "strength": "50 strips",
+   "form": "test strips",
+   "composition": "Blood glucose test strips",
+   "manufacturer": "LifeScan",
+   "hsn": "382200",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "pack",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "TELMA-20",
+   "name": "Telma 20",
+   "strength": "20 mg",
+   "form": "tablet",
+   "composition": "Telmisartan 20 mg",
+   "manufacturer": "Glenmark",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "TELMA-40",
+   "name": "Telma 40",
+   "strength": "40 mg",
+   "form": "tablet",
+   "composition": "Telmisartan 40 mg",
+   "manufacturer": "Glenmark",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "TELMA-80",
+   "name": "Telma 80",
+   "strength": "80 mg",
+   "form": "tablet",
+   "composition": "Telmisartan 80 mg",
+   "manufacturer": "Glenmark",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "TELMA-H",
+   "name": "Telma H",
+   "strength": "40 mg + 12.5 mg",
+   "form": "tablet",
+   "composition": "Telmisartan 40 mg + Hydrochlorothiazide 12.5 mg",
+   "manufacturer": "Glenmark",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "TELMA-AM",
+   "name": "Telma AM",
+   "strength": "40 mg + 5 mg",
+   "form": "tablet",
+   "composition": "Telmisartan 40 mg + Amlodipine 5 mg",
+   "manufacturer": "Glenmark",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "TELMIKIND-40",
+   "name": "Telmikind 40",
+   "strength": "40 mg",
+   "form": "tablet",
+   "composition": "Telmisartan 40 mg",
+   "manufacturer": "Mankind",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "AMLONG-5",
+   "name": "Amlong 5",
+   "strength": "5 mg",
+   "form": "tablet",
+   "composition": "Amlodipine 5 mg",
+   "manufacturer": "Micro Labs",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "AMLONG-2-5",
+   "name": "Amlong 2.5",
+   "strength": "2.5 mg",
+   "form": "tablet",
+   "composition": "Amlodipine 2.5 mg",
+   "manufacturer": "Micro Labs",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "AMLOPRES-5",
+   "name": "Amlopres 5",
+   "strength": "5 mg",
+   "form": "tablet",
+   "composition": "Amlodipine 5 mg",
+   "manufacturer": "Cipla",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "STAMLO-5",
+   "name": "Stamlo 5",
+   "strength": "5 mg",
+   "form": "tablet",
+   "composition": "Amlodipine 5 mg",
+   "manufacturer": "Dr. Reddy's",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "LOSAR-50",
+   "name": "Losar 50",
+   "strength": "50 mg",
+   "form": "tablet",
+   "composition": "Losartan 50 mg",
+   "manufacturer": "Unichem",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "LOSAR-H",
+   "name": "Losar H",
+   "strength": "50 mg + 12.5 mg",
+   "form": "tablet",
+   "composition": "Losartan 50 mg + Hydrochlorothiazide 12.5 mg",
+   "manufacturer": "Unichem",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "OLMEZEST-20",
+   "name": "Olmezest 20",
+   "strength": "20 mg",
+   "form": "tablet",
+   "composition": "Olmesartan 20 mg",
+   "manufacturer": "Sun Pharma",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "CILACAR-10",
+   "name": "Cilacar 10",
+   "strength": "10 mg",
+   "form": "tablet",
+   "composition": "Cilnidipine 10 mg",
+   "manufacturer": "J B Chemicals",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "MET-XL-25",
+   "name": "Met XL 25",
+   "strength": "25 mg",
+   "form": "tablet",
+   "composition": "Metoprolol Succinate 25 mg (ER)",
+   "manufacturer": "Ajanta",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "MET-XL-50",
+   "name": "Met XL 50",
+   "strength": "50 mg",
+   "form": "tablet",
+   "composition": "Metoprolol Succinate 50 mg (ER)",
+   "manufacturer": "Ajanta",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "ATEN-50",
+   "name": "Aten 50",
+   "strength": "50 mg",
+   "form": "tablet",
+   "composition": "Atenolol 50 mg",
+   "manufacturer": "Zydus",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 14
+    },
+    {
+     "unit": "box",
+     "factor": 140
+    }
+   ],
+   "reorderLevel": 28
+  },
+  {
+   "sku": "CONCOR-5",
+   "name": "Concor 5",
+   "strength": "5 mg",
+   "form": "tablet",
+   "composition": "Bisoprolol 5 mg",
+   "manufacturer": "Merck",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "NEBICARD-5",
+   "name": "Nebicard 5",
+   "strength": "5 mg",
+   "form": "tablet",
+   "composition": "Nebivolol 5 mg",
+   "manufacturer": "Torrent",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "ATORVA-10",
+   "name": "Atorva 10",
+   "strength": "10 mg",
+   "form": "tablet",
+   "composition": "Atorvastatin 10 mg",
+   "manufacturer": "Zydus",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "ATORVA-20",
+   "name": "Atorva 20",
+   "strength": "20 mg",
+   "form": "tablet",
+   "composition": "Atorvastatin 20 mg",
+   "manufacturer": "Zydus",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "ATORVA-40",
+   "name": "Atorva 40",
+   "strength": "40 mg",
+   "form": "tablet",
+   "composition": "Atorvastatin 40 mg",
+   "manufacturer": "Zydus",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "STORVAS-10",
+   "name": "Storvas 10",
+   "strength": "10 mg",
+   "form": "tablet",
+   "composition": "Atorvastatin 10 mg",
+   "manufacturer": "Sun Pharma",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "ROSUVAS-10",
+   "name": "Rosuvas 10",
+   "strength": "10 mg",
+   "form": "tablet",
+   "composition": "Rosuvastatin 10 mg",
+   "manufacturer": "Sun Pharma",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "ROSUVAS-20",
+   "name": "Rosuvas 20",
+   "strength": "20 mg",
+   "form": "tablet",
+   "composition": "Rosuvastatin 20 mg",
+   "manufacturer": "Sun Pharma",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "ROZAVEL-10",
+   "name": "Rozavel 10",
+   "strength": "10 mg",
+   "form": "tablet",
+   "composition": "Rosuvastatin 10 mg",
+   "manufacturer": "Sun Pharma",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "ECOSPRIN-75",
+   "name": "Ecosprin 75",
+   "strength": "75 mg",
+   "form": "tablet",
+   "composition": "Aspirin 75 mg",
+   "manufacturer": "USV",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 14
+    },
+    {
+     "unit": "box",
+     "factor": 140
+    }
+   ],
+   "reorderLevel": 28
+  },
+  {
+   "sku": "ECOSPRIN-150",
+   "name": "Ecosprin 150",
+   "strength": "150 mg",
+   "form": "tablet",
+   "composition": "Aspirin 150 mg",
+   "manufacturer": "USV",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 14
+    },
+    {
+     "unit": "box",
+     "factor": 140
+    }
+   ],
+   "reorderLevel": 28
+  },
+  {
+   "sku": "ECOSPRIN-AV-75",
+   "name": "Ecosprin AV 75",
+   "strength": "75 mg + 10 mg",
+   "form": "capsule",
+   "composition": "Aspirin 75 mg + Atorvastatin 10 mg",
+   "manufacturer": "USV",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "capsule",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "CLOPILET-75",
+   "name": "Clopilet 75",
+   "strength": "75 mg",
+   "form": "tablet",
+   "composition": "Clopidogrel 75 mg",
+   "manufacturer": "Sun Pharma",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "DEPLATT-75",
+   "name": "Deplatt 75",
+   "strength": "75 mg",
+   "form": "tablet",
+   "composition": "Clopidogrel 75 mg",
+   "manufacturer": "Torrent",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "CLOPITAB-75",
+   "name": "Clopitab 75",
+   "strength": "75 mg",
+   "form": "tablet",
+   "composition": "Clopidogrel 75 mg",
+   "manufacturer": "Lupin",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "CLOPITAB-A-75",
+   "name": "Clopitab A 75",
+   "strength": "75 mg + 75 mg",
+   "form": "capsule",
+   "composition": "Clopidogrel 75 mg + Aspirin 75 mg",
+   "manufacturer": "Lupin",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "capsule",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "SORBITRATE-5",
+   "name": "Sorbitrate 5",
+   "strength": "5 mg",
+   "form": "tablet",
+   "composition": "Isosorbide Dinitrate 5 mg",
+   "manufacturer": "Abbott",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 50
+    },
+    {
+     "unit": "box",
+     "factor": 200
+    }
+   ],
+   "reorderLevel": 100
+  },
+  {
+   "sku": "LASIX-40",
+   "name": "Lasix 40",
+   "strength": "40 mg",
+   "form": "tablet",
+   "composition": "Furosemide 40 mg",
+   "manufacturer": "Sanofi",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "DYTOR-10",
+   "name": "Dytor 10",
+   "strength": "10 mg",
+   "form": "tablet",
+   "composition": "Torsemide 10 mg",
+   "manufacturer": "Cipla",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "ALDACTONE-25",
+   "name": "Aldactone 25",
+   "strength": "25 mg",
+   "form": "tablet",
+   "composition": "Spironolactone 25 mg",
+   "manufacturer": "RPG Life Sciences",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "WARF-5",
+   "name": "Warf 5",
+   "strength": "5 mg",
+   "form": "tablet",
+   "composition": "Warfarin 5 mg",
+   "manufacturer": "Cipla",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 30
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 60
+  },
+  {
+   "sku": "THYRONORM-25-MCG",
+   "name": "Thyronorm 25 mcg",
+   "strength": "25 mcg",
+   "form": "tablet",
+   "composition": "Thyroxine Sodium 25 mcg",
+   "manufacturer": "Abbott",
+   "hsn": "300439",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "bottle",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 200
+  },
+  {
+   "sku": "THYRONORM-50-MCG",
+   "name": "Thyronorm 50 mcg",
+   "strength": "50 mcg",
+   "form": "tablet",
+   "composition": "Thyroxine Sodium 50 mcg",
+   "manufacturer": "Abbott",
+   "hsn": "300439",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "bottle",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 200
+  },
+  {
+   "sku": "THYRONORM-75-MCG",
+   "name": "Thyronorm 75 mcg",
+   "strength": "75 mcg",
+   "form": "tablet",
+   "composition": "Thyroxine Sodium 75 mcg",
+   "manufacturer": "Abbott",
+   "hsn": "300439",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "bottle",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 200
+  },
+  {
+   "sku": "THYRONORM-100-MCG",
+   "name": "Thyronorm 100 mcg",
+   "strength": "100 mcg",
+   "form": "tablet",
+   "composition": "Thyroxine Sodium 100 mcg",
+   "manufacturer": "Abbott",
+   "hsn": "300439",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "bottle",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 200
+  },
+  {
+   "sku": "ELTROXIN-50-MCG",
+   "name": "Eltroxin 50 mcg",
+   "strength": "50 mcg",
+   "form": "tablet",
+   "composition": "Thyroxine Sodium 50 mcg",
+   "manufacturer": "GSK",
+   "hsn": "300439",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "bottle",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 200
+  },
+  {
+   "sku": "NEO-MERCAZOLE-5",
+   "name": "Neo-Mercazole 5",
+   "strength": "5 mg",
+   "form": "tablet",
+   "composition": "Carbimazole 5 mg",
+   "manufacturer": "Abbott",
+   "hsn": "300439",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 200
+  },
+  {
+   "sku": "BECOSULES",
+   "name": "Becosules",
+   "strength": "B-complex + C",
+   "form": "capsule",
+   "composition": "Vitamin B-complex + Vitamin C",
+   "manufacturer": "Pfizer",
+   "hsn": "300450",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "capsule",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 20
+    },
+    {
+     "unit": "box",
+     "factor": 200
+    }
+   ],
+   "reorderLevel": 40
+  },
+  {
+   "sku": "BECOSULES-Z",
+   "name": "Becosules Z",
+   "strength": "B-complex + C + Zinc",
+   "form": "capsule",
+   "composition": "Vitamin B-complex + Vitamin C + Zinc",
+   "manufacturer": "Pfizer",
+   "hsn": "300450",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "capsule",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 20
+    },
+    {
+     "unit": "box",
+     "factor": 200
+    }
+   ],
+   "reorderLevel": 40
+  },
+  {
+   "sku": "NEUROBION-FORTE",
+   "name": "Neurobion Forte",
+   "strength": "B1 + B6 + B12",
+   "form": "tablet",
+   "composition": "Vitamin B1 10 mg + B6 3 mg + B12 15 mcg + Niacinamide + Calcium Pantothenate",
+   "manufacturer": "P&G Health",
+   "hsn": "300450",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 30
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 60
+  },
+  {
+   "sku": "SHELCAL-500",
+   "name": "Shelcal 500",
+   "strength": "500 mg + 250 IU",
+   "form": "tablet",
+   "composition": "Calcium Carbonate (eq. elemental Calcium 500 mg) + Vitamin D3 250 IU",
+   "manufacturer": "Torrent",
+   "hsn": "300450",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "SHELCAL-HD",
+   "name": "Shelcal HD",
+   "strength": "calcium + D3",
+   "form": "tablet",
+   "composition": "Calcium + Vitamin D3 (high dose)",
+   "manufacturer": "Torrent",
+   "hsn": "300450",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "CIPCAL-500",
+   "name": "Cipcal 500",
+   "strength": "500 mg + 250 IU",
+   "form": "tablet",
+   "composition": "Calcium Carbonate + Vitamin D3",
+   "manufacturer": "Cipla",
+   "hsn": "300450",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "GEMCAL",
+   "name": "Gemcal",
+   "strength": "0.25 mcg + 500 mg",
+   "form": "capsule",
+   "composition": "Calcitriol 0.25 mcg + Calcium Carbonate 500 mg + Zinc 7.5 mg",
+   "manufacturer": "Alkem",
+   "hsn": "300450",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "capsule",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "CALCIROL-SACHET",
+   "name": "Calcirol Sachet",
+   "strength": "60000 IU",
+   "form": "sachet",
+   "composition": "Cholecalciferol 60,000 IU",
+   "manufacturer": "Zydus",
+   "hsn": "300450",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "sachet",
+     "factor": 1
+    },
+    {
+     "unit": "box",
+     "factor": 10
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "UPRISE-D3-60K",
+   "name": "Uprise D3 60K",
+   "strength": "60000 IU",
+   "form": "capsule",
+   "composition": "Cholecalciferol 60,000 IU",
+   "manufacturer": "Alkem",
+   "hsn": "300450",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "capsule",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 4
+    },
+    {
+     "unit": "box",
+     "factor": 40
+    }
+   ],
+   "reorderLevel": 8
+  },
+  {
+   "sku": "SUPRADYN",
+   "name": "Supradyn",
+   "strength": "multivitamin",
+   "form": "tablet",
+   "composition": "Multivitamin + Multimineral",
+   "manufacturer": "Bayer",
+   "hsn": "300450",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "ZINCOVIT",
+   "name": "Zincovit",
+   "strength": "multivitamin + zinc",
+   "form": "tablet",
+   "composition": "Multivitamin + Multimineral + Zinc",
+   "manufacturer": "Apex Labs",
+   "hsn": "300450",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "ZINCOVIT-SYRUP",
+   "name": "Zincovit Syrup",
+   "strength": "200 ml",
+   "form": "syrup",
+   "composition": "Multivitamin + Multimineral + Zinc",
+   "manufacturer": "Apex Labs",
+   "hsn": "300450",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "bottle",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "A-TO-Z-NS",
+   "name": "A to Z NS",
+   "strength": "multivitamin",
+   "form": "tablet",
+   "composition": "Multivitamin + Multimineral",
+   "manufacturer": "Alkem",
+   "hsn": "300450",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "REVITAL-H",
+   "name": "Revital H",
+   "strength": "ginseng + multivitamin",
+   "form": "capsule",
+   "composition": "Ginseng + Multivitamins + Minerals",
+   "manufacturer": "Sun Pharma",
+   "hsn": "300450",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "capsule",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "LIMCEE-500",
+   "name": "Limcee 500",
+   "strength": "500 mg",
+   "form": "tablet",
+   "composition": "Vitamin C 500 mg (chewable)",
+   "manufacturer": "Abbott",
+   "hsn": "300450",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "EVION-400",
+   "name": "Evion 400",
+   "strength": "400 mg",
+   "form": "capsule",
+   "composition": "Vitamin E 400 mg",
+   "manufacturer": "P&G Health",
+   "hsn": "300450",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "capsule",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "FOLVITE-5",
+   "name": "Folvite 5",
+   "strength": "5 mg",
+   "form": "tablet",
+   "composition": "Folic Acid 5 mg",
+   "manufacturer": "Pfizer",
+   "hsn": "300450",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 30
+    },
+    {
+     "unit": "box",
+     "factor": 300
+    }
+   ],
+   "reorderLevel": 60
+  },
+  {
+   "sku": "AUTRIN",
+   "name": "Autrin",
+   "strength": "iron + folic acid + B12",
+   "form": "capsule",
+   "composition": "Ferrous Fumarate + Folic Acid + Vitamin B12",
+   "manufacturer": "Pfizer",
+   "hsn": "300450",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "capsule",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 30
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 60
+  },
+  {
+   "sku": "LIVOGEN",
+   "name": "Livogen",
+   "strength": "152 mg + 1.5 mg",
+   "form": "tablet",
+   "composition": "Ferrous Fumarate 152 mg + Folic Acid 1.5 mg",
+   "manufacturer": "P&G Health",
+   "hsn": "300450",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "OROFER-XT",
+   "name": "Orofer XT",
+   "strength": "100 mg + 1.5 mg",
+   "form": "tablet",
+   "composition": "Ferrous Ascorbate 100 mg + Folic Acid 1.5 mg",
+   "manufacturer": "Emcure",
+   "hsn": "300450",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "DEXORANGE",
+   "name": "Dexorange",
+   "strength": "200 ml",
+   "form": "syrup",
+   "composition": "Ferric Ammonium Citrate + Folic Acid + Vitamin B12",
+   "manufacturer": "Franco-Indian",
+   "hsn": "300450",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "bottle",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "METHYCOBAL-500",
+   "name": "Methycobal 500",
+   "strength": "500 mcg",
+   "form": "tablet",
+   "composition": "Methylcobalamin 500 mcg",
+   "manufacturer": "Eisai",
+   "hsn": "300450",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "WYSOLONE-5",
+   "name": "Wysolone 5",
+   "strength": "5 mg",
+   "form": "tablet",
+   "composition": "Prednisolone 5 mg",
+   "manufacturer": "Pfizer",
+   "hsn": "300432",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "WYSOLONE-10",
+   "name": "Wysolone 10",
+   "strength": "10 mg",
+   "form": "tablet",
+   "composition": "Prednisolone 10 mg",
+   "manufacturer": "Pfizer",
+   "hsn": "300432",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "OMNACORTIL-10",
+   "name": "Omnacortil 10",
+   "strength": "10 mg",
+   "form": "tablet",
+   "composition": "Prednisolone 10 mg",
+   "manufacturer": "Macleods",
+   "hsn": "300432",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "OMNACORTIL-20",
+   "name": "Omnacortil 20",
+   "strength": "20 mg",
+   "form": "tablet",
+   "composition": "Prednisolone 20 mg",
+   "manufacturer": "Macleods",
+   "hsn": "300432",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "MEDROL-4",
+   "name": "Medrol 4",
+   "strength": "4 mg",
+   "form": "tablet",
+   "composition": "Methylprednisolone 4 mg",
+   "manufacturer": "Pfizer",
+   "hsn": "300432",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "MEDROL-8",
+   "name": "Medrol 8",
+   "strength": "8 mg",
+   "form": "tablet",
+   "composition": "Methylprednisolone 8 mg",
+   "manufacturer": "Pfizer",
+   "hsn": "300432",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "DEFCORT-6",
+   "name": "Defcort 6",
+   "strength": "6 mg",
+   "form": "tablet",
+   "composition": "Deflazacort 6 mg",
+   "manufacturer": "Macleods",
+   "hsn": "300432",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "DEXONA-0-5",
+   "name": "Dexona 0.5",
+   "strength": "0.5 mg",
+   "form": "tablet",
+   "composition": "Dexamethasone 0.5 mg",
+   "manufacturer": "Zydus",
+   "hsn": "300432",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 20
+    },
+    {
+     "unit": "box",
+     "factor": 200
+    }
+   ],
+   "reorderLevel": 40
+  },
+  {
+   "sku": "BETNOVATE-C",
+   "name": "Betnovate C",
+   "strength": "0.1% + 3%",
+   "form": "cream",
+   "composition": "Betamethasone Valerate 0.1% + Clioquinol 3%",
+   "manufacturer": "GSK",
+   "hsn": "300432",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tube",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "BETNOVATE-N",
+   "name": "Betnovate N",
+   "strength": "0.1% + 0.5%",
+   "form": "cream",
+   "composition": "Betamethasone Valerate 0.1% + Neomycin 0.5%",
+   "manufacturer": "GSK",
+   "hsn": "300432",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tube",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "SOFRAMYCIN-SKIN-CREAM",
+   "name": "Soframycin Skin Cream",
+   "strength": "1%",
+   "form": "cream",
+   "composition": "Framycetin Sulphate 1%",
+   "manufacturer": "Sanofi",
+   "hsn": "300420",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tube",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "NEOSPORIN-POWDER",
+   "name": "Neosporin Powder",
+   "strength": "antibiotic",
+   "form": "powder",
+   "composition": "Neomycin + Polymyxin B + Bacitracin",
+   "manufacturer": "GSK",
+   "hsn": "300420",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "piece",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "T-BACT-OINTMENT",
+   "name": "T-Bact Ointment",
+   "strength": "2%",
+   "form": "ointment",
+   "composition": "Mupirocin 2%",
+   "manufacturer": "GSK",
+   "hsn": "300420",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tube",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "FUCIDIN-CREAM",
+   "name": "Fucidin Cream",
+   "strength": "2%",
+   "form": "cream",
+   "composition": "Fusidic Acid 2%",
+   "manufacturer": "Leo Pharma",
+   "hsn": "300420",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tube",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "TENOVATE-CREAM",
+   "name": "Tenovate Cream",
+   "strength": "0.05%",
+   "form": "cream",
+   "composition": "Clobetasol Propionate 0.05%",
+   "manufacturer": "GSK",
+   "hsn": "300432",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tube",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "MOMATE-CREAM",
+   "name": "Momate Cream",
+   "strength": "0.1%",
+   "form": "cream",
+   "composition": "Mometasone Furoate 0.1%",
+   "manufacturer": "Glenmark",
+   "hsn": "300432",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tube",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "SILVEREX-CREAM",
+   "name": "Silverex Cream",
+   "strength": "1%",
+   "form": "cream",
+   "composition": "Silver Sulphadiazine 1%",
+   "manufacturer": "Sun Pharma",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tube",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "BURNOL-CREAM",
+   "name": "Burnol Cream",
+   "strength": "antiseptic",
+   "form": "cream",
+   "composition": "Aminacrine + Cetrimide",
+   "manufacturer": "Dr. Morepen",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tube",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "BOROLINE",
+   "name": "Boroline",
+   "strength": "20 g",
+   "form": "cream",
+   "composition": "Boric Acid + Zinc Oxide",
+   "manufacturer": "G D Pharma",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tube",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "BENZAC-AC-2-5",
+   "name": "Benzac AC 2.5",
+   "strength": "2.5%",
+   "form": "gel",
+   "composition": "Benzoyl Peroxide 2.5%",
+   "manufacturer": "Galderma",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tube",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "ADAFERIN-GEL",
+   "name": "Adaferin Gel",
+   "strength": "0.1%",
+   "form": "gel",
+   "composition": "Adapalene 0.1%",
+   "manufacturer": "Galderma",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tube",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "CLINDAC-A-GEL",
+   "name": "Clindac A Gel",
+   "strength": "1%",
+   "form": "gel",
+   "composition": "Clindamycin 1%",
+   "manufacturer": "Galderma",
+   "hsn": "300420",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tube",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "BETADINE-OINTMENT",
+   "name": "Betadine Ointment",
+   "strength": "5%",
+   "form": "ointment",
+   "composition": "Povidone Iodine 5%",
+   "manufacturer": "Win-Medicare",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tube",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "BETADINE-SOLUTION",
+   "name": "Betadine Solution",
+   "strength": "10%",
+   "form": "solution",
+   "composition": "Povidone Iodine 10%",
+   "manufacturer": "Win-Medicare",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "bottle",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "MOXICIP-EYE-DROPS",
+   "name": "Moxicip Eye Drops",
+   "strength": "0.5%",
+   "form": "eye drops",
+   "composition": "Moxifloxacin 0.5%",
+   "manufacturer": "Cipla",
+   "hsn": "300420",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "bottle",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "CIPLOX-EYE-DROPS",
+   "name": "Ciplox Eye Drops",
+   "strength": "0.3%",
+   "form": "eye drops",
+   "composition": "Ciprofloxacin 0.3%",
+   "manufacturer": "Cipla",
+   "hsn": "300420",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "bottle",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "TOBREX-EYE-DROPS",
+   "name": "Tobrex Eye Drops",
+   "strength": "0.3%",
+   "form": "eye drops",
+   "composition": "Tobramycin 0.3%",
+   "manufacturer": "Novartis",
+   "hsn": "300420",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "bottle",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "REFRESH-TEARS",
+   "name": "Refresh Tears",
+   "strength": "0.5%",
+   "form": "eye drops",
+   "composition": "Carboxymethylcellulose 0.5%",
+   "manufacturer": "AbbVie",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "bottle",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "CANDIBIOTIC-EAR-DROPS",
+   "name": "Candibiotic Ear Drops",
+   "strength": "ear drops",
+   "form": "ear drops",
+   "composition": "Beclomethasone + Clotrimazole + Chloramphenicol + Lignocaine",
+   "manufacturer": "Glenmark",
+   "hsn": "300420",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "bottle",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "PREGABA-75",
+   "name": "Pregaba 75",
+   "strength": "75 mg",
+   "form": "capsule",
+   "composition": "Pregabalin 75 mg",
+   "manufacturer": "Intas",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "capsule",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "PREGABA-M-75",
+   "name": "Pregaba M 75",
+   "strength": "75 mg + 750 mcg",
+   "form": "capsule",
+   "composition": "Pregabalin 75 mg + Methylcobalamin 750 mcg",
+   "manufacturer": "Intas",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "capsule",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "GABAPIN-300",
+   "name": "Gabapin 300",
+   "strength": "300 mg",
+   "form": "tablet",
+   "composition": "Gabapentin 300 mg",
+   "manufacturer": "Intas",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "GABAPIN-NT",
+   "name": "Gabapin NT",
+   "strength": "100 mg + 10 mg",
+   "form": "tablet",
+   "composition": "Gabapentin 100 mg + Nortriptyline 10 mg",
+   "manufacturer": "Intas",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "NEXITO-10",
+   "name": "Nexito 10",
+   "strength": "10 mg",
+   "form": "tablet",
+   "composition": "Escitalopram 10 mg",
+   "manufacturer": "Sun Pharma",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "TRYPTOMER-10",
+   "name": "Tryptomer 10",
+   "strength": "10 mg",
+   "form": "tablet",
+   "composition": "Amitriptyline 10 mg",
+   "manufacturer": "Merind",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 30
+    },
+    {
+     "unit": "box",
+     "factor": 300
+    }
+   ],
+   "reorderLevel": 60
+  },
+  {
+   "sku": "LEVIPIL-500",
+   "name": "Levipil 500",
+   "strength": "500 mg",
+   "form": "tablet",
+   "composition": "Levetiracetam 500 mg",
+   "manufacturer": "Sun Pharma",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "VALPARIN-200",
+   "name": "Valparin 200",
+   "strength": "200 mg",
+   "form": "tablet",
+   "composition": "Sodium Valproate 200 mg",
+   "manufacturer": "Sanofi",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "EPTOIN-100",
+   "name": "Eptoin 100",
+   "strength": "100 mg",
+   "form": "tablet",
+   "composition": "Phenytoin 100 mg",
+   "manufacturer": "Abbott",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "TEGRETOL-200",
+   "name": "Tegretol 200",
+   "strength": "200 mg",
+   "form": "tablet",
+   "composition": "Carbamazepine 200 mg",
+   "manufacturer": "Novartis",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "VERTIN-8",
+   "name": "Vertin 8",
+   "strength": "8 mg",
+   "form": "tablet",
+   "composition": "Betahistine 8 mg",
+   "manufacturer": "Abbott",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "VERTIN-16",
+   "name": "Vertin 16",
+   "strength": "16 mg",
+   "form": "tablet",
+   "composition": "Betahistine 16 mg",
+   "manufacturer": "Abbott",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "STUGERON-25",
+   "name": "Stugeron 25",
+   "strength": "25 mg",
+   "form": "tablet",
+   "composition": "Cinnarizine 25 mg",
+   "manufacturer": "Kenvue",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "URIMAX-0-4",
+   "name": "Urimax 0.4",
+   "strength": "0.4 mg",
+   "form": "capsule",
+   "composition": "Tamsulosin 0.4 mg",
+   "manufacturer": "Cipla",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "capsule",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "URIMAX-D",
+   "name": "Urimax D",
+   "strength": "0.4 mg + 0.5 mg",
+   "form": "capsule",
+   "composition": "Tamsulosin 0.4 mg + Dutasteride 0.5 mg",
+   "manufacturer": "Cipla",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "capsule",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 15
+    },
+    {
+     "unit": "box",
+     "factor": 150
+    }
+   ],
+   "reorderLevel": 30
+  },
+  {
+   "sku": "CYSTONE",
+   "name": "Cystone",
+   "strength": "herbal",
+   "form": "tablet",
+   "composition": "Herbal (Ayurvedic) urinary formulation",
+   "manufacturer": "Himalaya",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "bottle",
+     "factor": 60
+    }
+   ],
+   "reorderLevel": 120
+  },
+  {
+   "sku": "ALKASOL",
+   "name": "Alkasol",
+   "strength": "100 ml",
+   "form": "syrup",
+   "composition": "Disodium Hydrogen Citrate 1.37 g/5 ml",
+   "manufacturer": "Stadmed",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "bottle",
+     "factor": 1
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "DUPHASTON-10",
+   "name": "Duphaston 10",
+   "strength": "10 mg",
+   "form": "tablet",
+   "composition": "Dydrogesterone 10 mg",
+   "manufacturer": "Abbott",
+   "hsn": "300439",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "SUSTEN-200",
+   "name": "Susten 200",
+   "strength": "200 mg",
+   "form": "capsule",
+   "composition": "Progesterone 200 mg (natural micronised)",
+   "manufacturer": "Sun Pharma",
+   "hsn": "300439",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "capsule",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "PRIMOLUT-N",
+   "name": "Primolut N",
+   "strength": "5 mg",
+   "form": "tablet",
+   "composition": "Norethisterone 5 mg",
+   "manufacturer": "Bayer",
+   "hsn": "300439",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "UNWANTED-72",
+   "name": "Unwanted 72",
+   "strength": "1.5 mg",
+   "form": "tablet",
+   "composition": "Levonorgestrel 1.5 mg",
+   "manufacturer": "Mankind",
+   "hsn": "300439",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "box",
+     "factor": 10
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "I-PILL",
+   "name": "i-pill",
+   "strength": "1.5 mg",
+   "form": "tablet",
+   "composition": "Levonorgestrel 1.5 mg",
+   "manufacturer": "Piramal",
+   "hsn": "300439",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "box",
+     "factor": 10
+    }
+   ],
+   "reorderLevel": 5
+  },
+  {
+   "sku": "OVRAL-L",
+   "name": "Ovral L",
+   "strength": "0.15 mg + 0.03 mg",
+   "form": "tablet",
+   "composition": "Levonorgestrel 0.15 mg + Ethinylestradiol 0.03 mg",
+   "manufacturer": "Pfizer",
+   "hsn": "300439",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 21
+    },
+    {
+     "unit": "box",
+     "factor": 210
+    }
+   ],
+   "reorderLevel": 42
+  },
+  {
+   "sku": "LETROZ-2-5",
+   "name": "Letroz 2.5",
+   "strength": "2.5 mg",
+   "form": "tablet",
+   "composition": "Letrozole 2.5 mg",
+   "manufacturer": "Sun Pharma",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 5
+    },
+    {
+     "unit": "box",
+     "factor": 50
+    }
+   ],
+   "reorderLevel": 10
+  },
+  {
+   "sku": "TRAPIC-MF",
+   "name": "Trapic MF",
+   "strength": "500 mg + 250 mg",
+   "form": "tablet",
+   "composition": "Tranexamic Acid 500 mg + Mefenamic Acid 250 mg",
+   "manufacturer": "J B Chemicals",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "PAUSE-500",
+   "name": "Pause 500",
+   "strength": "500 mg",
+   "form": "tablet",
+   "composition": "Tranexamic Acid 500 mg",
+   "manufacturer": "Torrent",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "ZYLORIC-100",
+   "name": "Zyloric 100",
+   "strength": "100 mg",
+   "form": "tablet",
+   "composition": "Allopurinol 100 mg",
+   "manufacturer": "GSK",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "FEBUTAZ-40",
+   "name": "Febutaz 40",
+   "strength": "40 mg",
+   "form": "tablet",
+   "composition": "Febuxostat 40 mg",
+   "manufacturer": "Sun Pharma",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "ZYCOLCHIN-0-5",
+   "name": "Zycolchin 0.5",
+   "strength": "0.5 mg",
+   "form": "tablet",
+   "composition": "Colchicine 0.5 mg",
+   "manufacturer": "Zydus",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  },
+  {
+   "sku": "FOLITRAX-7-5",
+   "name": "Folitrax 7.5",
+   "strength": "7.5 mg",
+   "form": "tablet",
+   "composition": "Methotrexate 7.5 mg",
+   "manufacturer": "Ipca",
+   "hsn": "300490",
+   "gstRate": 5,
+   "units": [
+    {
+     "unit": "tablet",
+     "factor": 1
+    },
+    {
+     "unit": "strip",
+     "factor": 10
+    },
+    {
+     "unit": "box",
+     "factor": 100
+    }
+   ],
+   "reorderLevel": 20
+  }
+ ]
+}

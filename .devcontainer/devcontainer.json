@@ -1,0 +1,38 @@
+{
+  "name": "ChemistVoice Web",
+  // Node 26 is the Active LTS line (since 2026-10-28). Debian 12 (bookworm) is a
+  // Playwright-supported distro for `playwright install --with-deps`.
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:26-bookworm",
+  "forwardPorts": [5173, 4173],
+  "portsAttributes": {
+    "5173": {
+      "label": "Vite dev server (npm run dev)",
+      "onAutoForward": "notify",
+      "protocol": "http"
+    },
+    "4173": {
+      "label": "Vite preview: real service worker + install (npm run build && npm run preview)",
+      "onAutoForward": "notify",
+      "protocol": "http"
+    }
+  },
+  // Installs exact locked deps, then the Chromium build Playwright needs plus its OS libraries.
+  "postCreateCommand": "npm ci && npx playwright install --with-deps chromium",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dbaeumer.vscode-eslint",
+        "bradlc.vscode-tailwindcss",
+        "ms-playwright.playwright",
+        "vitest.explorer"
+      ]
+    },
+    "codespaces": {
+      "openFiles": ["README.md"]
+    }
+  },
+  "hostRequirements": {
+    "cpus": 2,
+    "memory": "4gb"
+  }
+}

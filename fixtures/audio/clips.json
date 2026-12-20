@@ -1,0 +1,239 @@
+{
+  "$comment": "Clip → labelled phrase in fixtures/commands.json. synthetic/ = Windows en-US TTS (npm run fixtures:audio). Add real recordings with source \"recorded\".",
+  "clips": [
+    {
+      "file": "synthetic/01-dolo-650-das-patta-add-karo.wav",
+      "text": "Dolo 650 das patta add karo",
+      "voice": "Microsoft David Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/02-combiflam-1-patta-de-diya.wav",
+      "text": "Combiflam 1 patta de diya",
+      "voice": "Microsoft Zira Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/03-2-strip-montair-lc-sold.wav",
+      "text": "2 strip montair lc sold",
+      "voice": "Microsoft David Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/04-dolo-six-fifty-two-strips-sold.wav",
+      "text": "dolo six fifty two strips sold",
+      "voice": "Microsoft Zira Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/05-combi-flam-2-goli-becha.wav",
+      "text": "combi flam 2 goli becha",
+      "voice": "Microsoft David Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/06-alegra-120-kitne-ka-hai.wav",
+      "text": "alegra 120 kitne ka hai",
+      "voice": "Microsoft Zira Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/07-glicomet-500-kitna-bacha.wav",
+      "text": "glicomet 500 kitna bacha",
+      "voice": "Microsoft David Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/08-setzine-kitne-ka-hai.wav",
+      "text": "setzine kitne ka hai",
+      "voice": "Microsoft Zira Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/09-telma-40-do-patta-becha.wav",
+      "text": "telma 40 do patta becha",
+      "voice": "Microsoft David Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/10-thyronorm-50-mcg-1-bottle-sold.wav",
+      "text": "thyronorm 50 mcg 1 bottle sold",
+      "voice": "Microsoft Zira Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/11-dhai-patta-combiflam-bik-gaya.wav",
+      "text": "dhai patta combiflam bik gaya",
+      "voice": "Microsoft David Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/12-one-and-a-half-strip-dolo-650-sold.wav",
+      "text": "one and a half strip dolo 650 sold",
+      "voice": "Microsoft Zira Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/13-do-botal-ascoril-ls-bik-gayi.wav",
+      "text": "do botal ascoril ls bik gayi",
+      "voice": "Microsoft David Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/14-eno-6-pouch-becha.wav",
+      "text": "eno 6 pouch becha",
+      "voice": "Microsoft Zira Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/15-rosuvas-20-kitna-hai.wav",
+      "text": "rosuvas 20 kitna hai",
+      "voice": "Microsoft David Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/16-betadine-ointment-kidhar-hai.wav",
+      "text": "betadine ointment kidhar hai",
+      "voice": "Microsoft Zira Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/17-zifi-200-ka-rate-kya-hai.wav",
+      "text": "zifi 200 ka rate kya hai",
+      "voice": "Microsoft David Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/18-stock-of-levocet-m.wav",
+      "text": "stock of levocet m",
+      "voice": "Microsoft Zira Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/19-evion-400-check-stock.wav",
+      "text": "evion 400 check stock",
+      "voice": "Microsoft David Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/20-cetirizine-wali-goli-dikhao.wav",
+      "text": "cetirizine wali goli dikhao",
+      "voice": "Microsoft Zira Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/21-telma-40-jaisi-dawa.wav",
+      "text": "telma 40 jaisi dawa",
+      "voice": "Microsoft David Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/22-low-stock-list-dikhao.wav",
+      "text": "low stock list dikhao",
+      "voice": "Microsoft Zira Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/23-reorder-list.wav",
+      "text": "reorder list",
+      "voice": "Microsoft David Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/24-expiring-medicines.wav",
+      "text": "expiring medicines",
+      "voice": "Microsoft Zira Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/25-cancel-last-entry.wav",
+      "text": "cancel last entry",
+      "voice": "Microsoft David Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/26-dolo-650-ka-naya-maal-aaya-10-dabba.wav",
+      "text": "dolo 650 ka naya maal aaya 10 dabba",
+      "voice": "Microsoft Zira Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/27-volini-gel-paanch-tube-aa-gaye.wav",
+      "text": "volini gel paanch tube aa gaye",
+      "voice": "Microsoft David Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/28-crocin-advance-2-patta-damage-ho-gaya.wav",
+      "text": "crocin advance 2 patta damage ho gaya",
+      "voice": "Microsoft Zira Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/29-found-3-strips-calpol-650.wav",
+      "text": "found 3 strips calpol 650",
+      "voice": "Microsoft David Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/30-dolo-650-becha.wav",
+      "text": "dolo 650 becha",
+      "voice": "Microsoft Zira Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/31-telma-sold-1-strip.wav",
+      "text": "telma sold 1 strip",
+      "voice": "Microsoft David Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/32-allegra-1-patta-becha.wav",
+      "text": "allegra 1 patta becha",
+      "voice": "Microsoft Zira Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/33-aaj-mausam-accha-hai.wav",
+      "text": "aaj mausam accha hai",
+      "voice": "Microsoft David Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/34-dytor-10-pandrah-goli-becha.wav",
+      "text": "dytor 10 pandrah goli becha",
+      "voice": "Microsoft Zira Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/35-strepsils-orange-2-strip-sold.wav",
+      "text": "strepsils orange 2 strip sold",
+      "voice": "Microsoft David Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/36-doxy-1-l-dr-forte-ek-patta-becha.wav",
+      "text": "doxy 1 l dr forte ek patta becha",
+      "voice": "Microsoft Zira Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/37-telma-60-1-strip-sold.wav",
+      "text": "telma 60 1 strip sold",
+      "voice": "Microsoft David Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/38-combiflam-2-patta-becha-syrup.wav",
+      "text": "combiflam 2 patta becha syrup",
+      "voice": "Microsoft Zira Desktop",
+      "source": "synthetic"
+    },
+    {
+      "file": "synthetic/39-eldoper-100-goli-becha.wav",
+      "text": "eldoper 100 goli becha",
+      "voice": "Microsoft David Desktop",
+      "source": "synthetic"
+    }
+  ]
+}
