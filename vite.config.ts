@@ -103,7 +103,8 @@ export default defineConfig({
       workbox: {
         // App shell + seed data (bundled into the DB worker chunk) + sqlite3.wasm.
         globPatterns: ['**/*.{js,css,html,svg,png,ico,webmanifest,wasm,json}'],
-        // Optional engines (OCR core, ONNX runtime) are fetched on demand and runtime-cached.
+        // Optional engines (OCR core + English model, barcode reader, ONNX runtime) are fetched on demand
+        // from /vendor (same origin, never a CDN) and runtime-cached.
         globIgnores: ['**/html2canvas-*', '**/purify.es-*', '**/index.es-*', 'vendor/**', '**/ort-*.wasm', '**/ort-*.mjs', '**/*transformers*', '**/speech.worker-*', '**/llm.worker-*'],
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
         navigateFallback: '/index.html',
@@ -122,12 +123,6 @@ export default defineConfig({
               cacheName: 'cv-optional-engines',
               cacheableResponse: { statuses: [200] },
             },
-          },
-          {
-            // Tesseract language data (fetched once when the user enables OCR).
-            urlPattern: ({ url }) => url.hostname === 'cdn.jsdelivr.net' && url.pathname.includes('tessdata'),
-            handler: 'CacheFirst',
-            options: { cacheName: 'cv-ocr-lang', cacheableResponse: { statuses: [0, 200] } },
           },
         ],
       },

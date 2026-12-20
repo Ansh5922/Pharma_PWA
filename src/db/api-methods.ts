@@ -31,6 +31,7 @@ export const READ_METHODS = [
   'aliases',
   'getSetting',
   'parseCommand',
+  'readInvoice',
   'searchProducts',
   'substitutes',
   'byComposition',

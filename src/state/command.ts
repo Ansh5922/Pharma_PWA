@@ -2,6 +2,7 @@ import { create } from 'zustand';
 import type { PipelineResult } from '../nlp/pipeline.ts';
 import { db } from '../lib/db-client.ts';
 import { logEvent } from '../lib/log.ts';
+import { withModelFallback } from '../ai/llm.ts';
 
 interface CommandState {
   text: string;
@@ -31,7 +32,9 @@ export const useCommand = create<CommandState>((set, get) => ({
     if (!t) return null;
     set({ busy: true, error: null });
     try {
-      const result = await db.call('parseCommand', t, { rung: opts.rung ?? 'typed', inBill: !!opts.inBill });
+      const parsed = await db.call('parseCommand', t, { rung: opts.rung ?? 'typed', inBill: !!opts.inBill });
+      // The language model is asked only when the rules found no intent (and only if installed).
+      const { result } = await withModelFallback(parsed, !!opts.inBill);
       set({ result, busy: false, seq: get().seq + 1 });
       return result;
     } catch (err) {

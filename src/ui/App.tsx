@@ -19,6 +19,7 @@ import { SetupPage } from './pages/SetupPage.tsx';
 import { SignInPage } from './pages/SignInPage.tsx';
 import { TeachPage } from './pages/TeachPage.tsx';
 import { DebugPage } from './pages/DebugPage.tsx';
+import { AuditPage, BatchRecallPage } from './pages/HistoryPages.tsx';
 import { useRoute } from './router.ts';
 
 function Routes() {
@@ -26,6 +27,7 @@ function Routes() {
   let m: RegExpExecArray | null;
   if ((m = /^\/inventory\/(\d+)$/.exec(path))) return <ProductPage key={m[1]} id={Number(m[1])} />;
   if ((m = /^\/bills\/(\d+)$/.exec(path))) return <BillViewPage key={m[1]} id={Number(m[1])} />;
+  if ((m = /^\/batches\/(\d+)$/.exec(path))) return <BatchRecallPage key={m[1]} id={Number(m[1])} />;
   switch (path) {
     case '/':
       return <HomePage />;
@@ -55,6 +57,8 @@ function Routes() {
       return <TeachPage />;
     case '/debug':
       return <DebugPage />;
+    case '/audit':
+      return <AuditPage />;
     default:
       return (
         <main className="mx-auto max-w-5xl p-4">

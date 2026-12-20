@@ -7,10 +7,15 @@ import { RUNG_LABEL, rungStatuses, startListening, transcribeFile, type Listenin
 import { useSpeechSettings } from '../../state/speech-settings.ts';
 import { parseAlternatives } from '../../state/voice.ts';
 import { errorMessage } from '../format.ts';
+import { readInvoiceWithModel, secondReaderAvailable, withModelFallback, type ModelAttempt } from '../../ai/llm.ts';
+import { crossCheck } from '../../ocr/invoice-review.ts';
+import { recognizeInvoice, useOcr } from '../../ocr/ocr-client.ts';
+import type { OcrPage } from '../../ocr/types.ts';
+import type { DbResult } from '../../lib/db-client.ts';
 
 /**
- * /debug: paste text, upload audio, or speak, and see every pipeline stage with scores, the rung
- * used and timings. Also scores the labelled fixtures (and your own clips) on this device.
+ * /debug: paste text, upload audio or an invoice image, or speak, and see every pipeline stage with
+ * scores, the rung used and timings. Also scores the labelled fixtures (and your own clips) on this device.
  * Read-only: nothing here writes stock.
  */
 export function DebugPage() {
@@ -26,18 +31,53 @@ export function DebugPage() {
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const [listening, setListening] = useState<Listening | null>(null);
+  const [attempt, setAttempt] = useState<ModelAttempt | null>(null);
+  const [invoice, setInvoice] = useState<InvoiceDebug | null>(null);
+  const ocr = useOcr();
+
+  const show = async (r: PipelineResult | null) => {
+    setAttempt(null);
+    if (!r) return setResult(null);
+    // Same rule as the command bar: the language model is asked only when the rules found no intent.
+    const fb = await withModelFallback(r, inBill);
+    setAttempt(fb.attempt);
+    setResult(fb.result);
+  };
+
+  const runImage = async (file: File) => {
+    setBusy(true);
+    setError(null);
+    setInvoice(null);
+    try {
+      const t0 = performance.now();
+      const page = await recognizeInvoice(file);
+      const t1 = performance.now();
+      const read = await db.call('readInvoice', page);
+      const t2 = performance.now();
+      let second: InvoiceDebug['second'] = null;
+      if (secondReaderAvailable()) {
+        const s2 = await readInvoiceWithModel(file);
+        second = { note: s2.note, ms: s2.ms, disagreements: s2.rows ? crossCheck(read.rows, s2.rows).disagreements : null };
+      }
+      setInvoice({ page, read, ocrMs: t1 - t0, parseMs: t2 - t1, second });
+    } catch (err) {
+      setError(errorMessage(err));
+    } finally {
+      setBusy(false);
+    }
+  };
 
   const runText = async (e?: FormEvent) => {
     e?.preventDefault();
     if (!text.trim()) return;
     setError(null);
     setSpeech(null);
-    setResult(await db.call('parseCommand', text.trim(), { rung: 'typed', inBill }));
+    await show(await db.call('parseCommand', text.trim(), { rung: 'typed', inBill }));
   };
 
   const afterSpeech = async (s: SpeechResult) => {
     setSpeech(s);
-    setResult(s.alternatives.length ? await parseAlternatives(s.alternatives, s.rung, inBill) : null);
+    await show(s.alternatives.length ? await parseAlternatives(s.alternatives, s.rung, inBill) : null);
   };
 
   const runAudio = async (file: File) => {
@@ -125,11 +165,22 @@ export function DebugPage() {
           <button type="button" className={`btn ${listening ? 'btn-danger' : ''}`} disabled={busy || !chosenRung} onClick={() => void toggleMic()}>
             {listening ? 'Stop' : 'Speak'}
           </button>
-          <label className="btn opacity-60" title="Invoice reading arrives in P5">
-            Upload image (P5)
-            <input type="file" accept="image/*" className="hidden" disabled />
+          <label className={`btn ${busy ? 'pointer-events-none opacity-50' : ''}`}>
+            Upload invoice image
+            <input
+              type="file"
+              accept="image/*"
+              className="hidden"
+              data-testid="debug-image"
+              disabled={busy}
+              onChange={(e) => {
+                const f = e.target.files?.[0];
+                e.target.value = '';
+                if (f) void runImage(f);
+              }}
+            />
           </label>
-          {busy && <span className="text-sm">Working…</span>}
+          {busy && <span className="text-sm">{ocr.status === 'busy' || ocr.status === 'loading' ? `${ocr.step || 'Reading'}…` : 'Working…'}</span>}
         </div>
         {error && (
           <p role="alert" className="text-sm text-red-700">
@@ -139,10 +190,109 @@ export function DebugPage() {
       </section>
 
       {speech && <SpeechView s={speech} />}
+      {attempt && <ModelView a={attempt} />}
       {result && <PipelineView r={result} />}
+      {invoice && <InvoiceView d={invoice} />}
       <FixtureRunner />
       <ClipRunner rung={chosenRung} />
     </main>
+  );
+}
+
+interface InvoiceDebug {
+  page: OcrPage;
+  read: DbResult<'readInvoice'>;
+  ocrMs: number;
+  parseMs: number;
+  second: { note: string; ms: number; disagreements: number | null } | null;
+}
+
+function ModelView({ a }: { a: ModelAttempt }) {
+  return (
+    <section className="card space-y-1 p-4 text-sm" data-testid="debug-model">
+      <h2 className="font-semibold">Language model ({a.rung}, {Math.round(a.ms)} ms)</h2>
+      <Row label="Outcome">{a.note || '—'}</Row>
+      <Row label="Raw answer">
+        {/* Untrusted model text: rendered as plain text only. */}
+        <pre className="text-xs whitespace-pre-wrap">{a.raw ?? '—'}</pre>
+      </Row>
+      <Row label="Canonical">{a.canonical ?? '—'}</Row>
+    </section>
+  );
+}
+
+function InvoiceView({ d }: { d: InvoiceDebug }) {
+  const { page, read } = d;
+  const h = read.header;
+  return (
+    <section className="card space-y-3 p-4 text-sm" data-testid="debug-invoice">
+      <h2 className="font-semibold">Invoice reading</h2>
+      <Row label="OCR (rung 1)">
+        {page.engine} · {Math.round(d.ocrMs)} ms · {page.width}×{page.height}px (scale {page.scale.toFixed(2)}) · {page.lines.length} lines · skew {read.parsed.skewDeg}°
+      </Row>
+      <Row label="Second reader">{d.second ? `${d.second.note} · ${Math.round(d.second.ms)} ms${d.second.disagreements !== null ? ` · ${d.second.disagreements} disagreements` : ''}` : 'not available on this device'}</Row>
+      <Row label="Parse + match">{Math.round(d.parseMs)} ms · columns: {read.parsed.columns.join(', ') || 'none found'}</Row>
+      <Row label="Header">
+        {(['supplier', 'gstin', 'invoiceNo', 'invoiceDate', 'total'] as const).map((k) => (
+          <div key={k}>
+            {k}: <strong>{h[k] || '—'}</strong>
+            {h.flags[k] && <span className="ml-2 text-amber-800">⚠ {h.flags[k]}</span>}
+          </div>
+        ))}
+        {read.supplierKnown && <div className="text-xs text-slate-500">Matched an existing supplier.</div>}
+      </Row>
+      <Row label="Warnings">{read.parsed.warnings.length ? read.parsed.warnings.join(' ') : 'none'}</Row>
+      <div className="overflow-x-auto">
+        <table className="w-full text-xs" data-testid="debug-invoice-rows">
+          <thead className="text-left text-slate-500 uppercase">
+            <tr>
+              <th className="py-1">Printed</th>
+              <th>Product (top matches)</th>
+              <th>Batch</th>
+              <th>Exp</th>
+              <th>Qty</th>
+              <th>Rate</th>
+              <th>MRP</th>
+              <th>Amount</th>
+              <th>Flags</th>
+            </tr>
+          </thead>
+          <tbody>
+            {read.rows.map((r) => (
+              <tr key={r.key} className="border-t border-slate-100 align-top">
+                <td className="py-1">{r.productText}</td>
+                <td>{r.candidates?.map((c) => `${c.name} ${c.score.toFixed(2)}`).join(' | ') || '—'}</td>
+                <td>{r.batchNo}</td>
+                <td>{r.expiry}</td>
+                <td>{r.qty}</td>
+                <td>{r.rate}</td>
+                <td>{r.mrp}</td>
+                <td>{r.amount}</td>
+                <td className="text-amber-800">
+                  {Object.entries(r.flags ?? {})
+                    .map(([k, v]) => `${k}: ${v}`)
+                    .join('; ') || '—'}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <details>
+        <summary className="cursor-pointer text-slate-600">OCR lines with word confidence</summary>
+        <ol className="mt-1 font-mono text-xs">
+          {page.lines.map((l, i) => (
+            <li key={i}>
+              {l.words.map((w, j) => (
+                <span key={j} className={w.c < 70 ? 'bg-amber-100' : ''} title={`confidence ${w.c}`}>
+                  {w.t}{' '}
+                </span>
+              ))}
+            </li>
+          ))}
+        </ol>
+      </details>
+    </section>
   );
 }
 

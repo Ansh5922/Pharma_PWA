@@ -1,12 +1,18 @@
 /**
- * npm run eval — accuracy report for the command pipeline (and, once fixtures exist, OCR).
+ * npm run eval — accuracy report for the command pipeline, saved speech transcripts and the
+ * invoice-photo reader (OCR → parser → matcher → review checks).
  * Exits 1 when a gate is missed, so `npm run build` fails.
  *
  *   node scripts/eval.ts            summary + failures
  *   node scripts/eval.ts --all      every fixture with its result
  *   node scripts/eval.ts --json     machine-readable summary
+ *   node scripts/eval.ts --ocr-refresh   re-run Tesseract instead of using fixtures/invoices/ocr-cache.json
  */
-import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
+import { localMonth } from '../src/domain/time.ts';
+import { checkOcrGates, ExpectedInvoicesSchema, scoreImage, summarizeOcr, type ImageScore, type OcrReport } from '../src/eval/ocr-eval.ts';
+import type { ProductInfo } from '../src/ocr/invoice-review.ts';
+import { ocrFixtures } from './ocr-node.ts';
 import { checkGates, CommandFixtureFileSchema, evaluateCommands, type CommandReport, type Ratio } from '../src/eval/command-eval.ts';
 import { seedIndex, seedRows } from '../tests/support/seed-index.ts';
 
@@ -41,14 +47,28 @@ if (existsSync(transcriptsFile) && existsSync(clipsFile)) {
     speechReports.push(evaluateCommands([...heard.keys()], index, (id) => names.get(id) ?? `#${id}`, { rung, textFor: (f) => heard.get(f) ?? '' }));
   }
 }
-const invoiceDir = new URL('fixtures/invoices/', root);
-const invoiceCount = existsSync(invoiceDir) ? readdirSync(invoiceDir).filter((f) => f.endsWith('.json')).length : 0;
+// Invoice photos: rung 1 = Tesseract (run in Node, cached by image hash). Rung 2 (the browser's
+// built-in model as a second reader) only exists in Chrome, so it is not scored here.
+let ocr: OcrReport | null = null;
+let ocrScores: ImageScore[] = [];
+const expectedFile = new URL('fixtures/invoices/expected.json', root);
+if (existsSync(expectedFile)) {
+  const expected = ExpectedInvoicesSchema.parse(JSON.parse(readFileSync(expectedFile, 'utf8'))).invoices;
+  const files = expected.flatMap((e) => e.images.map((i) => i.file));
+  const pages = await ocrFixtures(files, { refresh: args.has('--ocr-refresh'), log: (s) => !args.has('--json') && console.log(s) });
+  const products = new Map<number, ProductInfo>(rows.map((r) => [r.id, { id: r.id, displayName: r.displayName, units: r.units, gstRate: r.gstRate }]));
+  const sku = new Map(rows.map((r) => [r.id, r.sku]));
+  const thisMonth = localMonth(new Date());
+  ocrScores = expected.flatMap((inv) => inv.images.map((img) => scoreImage(inv, img, pages.get(img.file)!, index, products, (id) => sku.get(id) ?? `#${id}`, thisMonth).score));
+  ocr = summarizeOcr('tesseract', ocrScores);
+}
 
 const pct = (r: Ratio) => `${(r.rate * 100).toFixed(1).padStart(5)}%  (${r.ok}/${r.total})`;
 const gates = [
   ...reports.flatMap((r) => checkGates(r).map((g) => ({ ...g, rung: r.rung }))),
   // Safety gate holds on every rung, whatever the audio quality.
   ...speechReports.flatMap((r) => checkGates(r).filter((g) => g.name === 'wrong auto-confirm').map((g) => ({ ...g, rung: r.rung }))),
+  ...(ocr ? checkOcrGates(ocr).map((g) => ({ ...g, rung: `ocr/${ocr!.rung}` })) : []),
 ];
 const failed = gates.filter((g) => !g.pass);
 
@@ -102,10 +122,24 @@ if (args.has('--json')) {
     if (wrong.length) console.log(`  Wrong auto-confirms on speech:\n    ${wrong.join('\n    ')}`);
   } else console.log('\nSpeech rungs: no saved transcripts yet (npm run eval:speech)');
   console.log('  Browser rungs (Web Speech on-device / cloud) are scored on the /debug page.');
-  console.log(`OCR field accuracy: ${invoiceCount ? `${invoiceCount} invoice fixture(s) (scored from P5)` : 'n/a — invoice fixtures arrive in P5'}`);
+  if (ocr) {
+    const p = (r: { ok: number; total: number; rate: number }) => `${(r.rate * 100).toFixed(1).padStart(5)}%  (${r.ok}/${r.total})`;
+    console.log(`\nInvoice photos — rung: ${ocr.rung}  (${ocr.images} images, avg OCR ${Math.round(ocr.avgOcrMs)} ms in Node)`);
+    console.log(`  OCR field accuracy     ${p(ocr.fieldAccuracy)}`);
+    for (const [v, r] of Object.entries(ocr.byVariant)) console.log(`    ${v.padEnd(20)} ${p(r)}`);
+    console.log(`  rows found             ${ocr.rows.found}/${ocr.rows.expected}`);
+    console.log(`  rows ready to save     ${ocr.rowsReady} (no red or "check" marks)`);
+    console.log(`  deliberate errors flagged ${ocr.expectedFlags.caught}/${ocr.expectedFlags.total}`);
+    console.log(`  silent wrong fields    ${ocr.silentErrors}  (wrong and not flagged)`);
+    console.log(`  by field: ${Object.entries(ocr.byField).map(([k, r]) => `${k} ${(r.rate * 100).toFixed(0)}%`).join(', ')}`);
+    const misses = ocrScores.flatMap((s) => s.fields.filter((f) => !f.ok || (args.has('--all') && f.flagged)).map((f) => `${s.file} ${f.field}: got "${f.got}" want "${f.want}"${f.flagged ? ' (flagged)' : ' SILENT'}`));
+    if (misses.length) console.log(`  Misses:\n    ${misses.join('\n    ')}`);
+    console.log('  Rung 2 (built-in model as second reader) runs only in Chrome; try it on /debug.');
+  } else console.log('\nInvoice photos: no fixtures (npm run fixtures:invoices)');
 
   console.log('\nGates:');
-  for (const g of gates) console.log(`  ${g.pass ? 'PASS' : 'FAIL'}  [${g.rung}] ${g.name}: ${(g.value * 100).toFixed(1)}% (target ${g.target})`);
+  const shown = (g: (typeof gates)[number]) => (g.name === 'silent wrong fields' ? String(g.value) : `${(g.value * 100).toFixed(1)}%`);
+  for (const g of gates) console.log(`  ${g.pass ? 'PASS' : 'FAIL'}  [${g.rung}] ${g.name}: ${shown(g)} (target ${g.target})`);
 }
 
 if (failed.length) {

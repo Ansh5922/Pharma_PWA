@@ -102,7 +102,7 @@ describe('speech ladder', () => {
     audioDecode: true,
   };
   const s = { lang: 'hi-IN' as const, whisperModel: 'base' as const, cloudConsent: null };
-  const settings = { ...s, whisperGpu: false, shopMode: false, wakeEnabled: false, wakePhrase: 'suniye', set: () => {} };
+  const settings = { ...s, whisperGpu: false, shopMode: false, wakeEnabled: false, wakePhrase: 'suniye', localLlm: false, ocrSecondReader: true, set: () => {} };
 
   it('falls back to typed commands when nothing is installed and cloud has no consent', () => {
     expect(activeRung(base, settings)).toBe('typed');

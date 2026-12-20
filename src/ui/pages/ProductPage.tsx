@@ -13,6 +13,7 @@ import { errorMessage, formatExpiry, formatINR, stockText } from '../format.ts';
 import { navigate } from '../router.ts';
 import { toast } from '../toast.ts';
 import { useDbQuery } from '../useDb.ts';
+import { ProductHistory } from './HistoryPages.tsx';
 
 export function NewProductPage() {
   return (
@@ -129,6 +130,9 @@ export function ProductPage({ id }: { id: number }) {
                     <button type="button" className="btn" onClick={() => setEditBatch(b)}>
                       Edit
                     </button>
+                    <Link href={`/batches/${b.id}`} className="btn" title="Who bought from this batch (for a recall)">
+                      Recall list
+                    </Link>
                     <button
                       type="button"
                       className="btn"
@@ -151,6 +155,7 @@ export function ProductPage({ id }: { id: number }) {
           </table>
         )}
       </section>
+      <ProductHistory productId={p.id} productName={p.displayName} units={p.units} batches={p.batches} />
       <section className="card" aria-labelledby="subs-h">
         <h2 id="subs-h" className="font-semibold">Substitutes (same composition)</h2>
         {subs.data && subs.data.exact.length + subs.data.sameSalt.length === 0 && <p className="mt-1 text-sm text-slate-500">None in this shop.</p>}

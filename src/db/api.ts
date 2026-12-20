@@ -28,6 +28,12 @@ import { AuditLog } from './audit.ts';
 import { ProductIndex, type SearchHit } from '../nlp/product-index.ts';
 import { mentionPhrase, runPipeline, type PipelineResult } from '../nlp/pipeline.ts';
 import { DomainError, serializeError, type SerializedError } from '../domain/errors.ts';
+import type { EntryRow } from '../domain/purchase-entry.ts';
+import { matchInvoiceItem } from '../ocr/invoice-match.ts';
+import { parseInvoice, type ParsedInvoice } from '../ocr/invoice-parse.ts';
+import { reviewHeader, reviewRows, type ProductInfo, type ReviewHeader } from '../ocr/invoice-review.ts';
+import type { OcrPage } from '../ocr/types.ts';
+import { jaroWinkler } from '../nlp/similarity.ts';
 
 /** What the hosting environment provides: the browser worker (OPFS) or Node tests (memory). */
 export interface DbHost {
@@ -60,6 +66,8 @@ export interface AppInfo {
   batchCount: number;
   movementCount: number;
   lastBackupAt: string | null;
+  /** First audit entry (shop set-up), for the "no backup for 7 days" reminder. */
+  firstUseAt: string | null;
   auditHead: { count: number; hash: string };
   hasStock: boolean;
 }
@@ -152,6 +160,7 @@ export class DbApi {
       batchCount: this.db.int('SELECT COUNT(*) FROM batches'),
       movementCount: this.db.int('SELECT COUNT(*) FROM stock_movements'),
       lastBackupAt: this.svc.getSetting<string>('last_backup_at') ?? null,
+      firstUseAt: this.db.value<string>('SELECT MIN(created_at) FROM audit_log') ?? null,
       auditHead: this.svc.audit.head(),
       hasStock: this.db.int('SELECT COUNT(*) FROM batch_stock WHERE qty > 0') > 0,
     };
@@ -313,6 +322,45 @@ export class DbApi {
     const id = this.db.value<number>('SELECT id FROM products WHERE barcode = ?', [code.trim()]);
     if (id === undefined || id === null) return null;
     return this.q.listProducts().find((p) => p.id === id) ?? null;
+  }
+
+  /**
+   * OCR words of an invoice photo → review header and rows (products matched against this shop's
+   * catalogue, known supplier names reused). Never writes: the user reviews and presses Save.
+   */
+  readInvoice(page: OcrPage): { parsed: ParsedInvoice; header: ReviewHeader; rows: EntryRow[]; supplierKnown: boolean } {
+    const index = this.productIndex();
+    const parsed = parseInvoice(page);
+    const matches = parsed.rows.map((r) => matchInvoiceItem(index, r.productText, r.pack));
+    const products = new Map<number, ProductInfo>();
+    for (const m of matches) {
+      for (const c of m.candidates) {
+        const it = index.get(c.productId);
+        if (it) products.set(it.id, { id: it.id, displayName: it.row.displayName, units: it.row.units, gstRate: it.row.gstRate });
+      }
+    }
+    const rows = reviewRows(parsed, matches, products, () => crypto.randomUUID());
+    const header = reviewHeader(parsed);
+    // Reuse an existing supplier's exact name (and GSTIN) when the read name is close to it.
+    let supplierKnown = false;
+    const key = (s: string) => s.toUpperCase().replace(/[^A-Z0-9]/g, '');
+    const known = this.q.suppliers();
+    const byGstin = header.gstin ? known.find((k) => k.gstin && key(k.gstin) === key(header.gstin)) : undefined;
+    const byName = known
+      .map((k) => ({ k, s: jaroWinkler(key(k.name), key(header.supplier)) }))
+      .filter((x) => x.s >= 0.92)
+      .sort((a, b) => b.s - a.s)[0]?.k;
+    const match = byGstin ?? byName;
+    if (match) {
+      supplierKnown = true;
+      header.supplier = match.name;
+      delete header.flags.supplier;
+      if (match.gstin && (!header.gstin || header.flags.gstin)) {
+        header.gstin = match.gstin;
+        delete header.flags.gstin;
+      }
+    }
+    return { parsed, header, rows, supplierKnown };
   }
 
   /** Typed or transcribed command → every pipeline stage with scores and timings. Never writes. */

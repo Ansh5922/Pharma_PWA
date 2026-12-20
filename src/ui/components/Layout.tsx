@@ -6,6 +6,8 @@ import { useSpeechSettings } from '../../state/speech-settings.ts';
 import { CommandBar } from '../commands/CommandBar.tsx';
 import { navigate, useRoute } from '../router.ts';
 import { Link } from './Link.tsx';
+import { BackupReminder } from './BackupSection.tsx';
+import { StorageWarning } from './StorageWarning.tsx';
 
 const NAV: { href: string; label: string; key: string; match: (p: string) => boolean }[] = [
   { href: '/', label: 'Home', key: 'h', match: (p) => p === '/' },
@@ -16,6 +18,7 @@ const NAV: { href: string; label: string; key: string; match: (p: string) => boo
   { href: '/khata', label: 'Khata', key: 'k', match: (p) => p.startsWith('/khata') },
   { href: '/alerts', label: 'Alerts', key: 'a', match: (p) => p === '/alerts' },
   { href: '/reports', label: 'Reports', key: 'r', match: (p) => p === '/reports' },
+  { href: '/audit', label: 'Audit log', key: 'l', match: (p) => p === '/audit' },
   { href: '/teach', label: 'Teach names', key: 't', match: (p) => p === '/teach' },
   { href: '/debug', label: 'Debug', key: 'd', match: (p) => p === '/debug' },
   { href: '/settings', label: 'Settings', key: 's', match: (p) => p === '/settings' },
@@ -89,6 +92,8 @@ export function Layout({ children }: { children: ReactNode }) {
           </div>
         </div>
       </header>
+      <StorageWarning />
+      <BackupReminder />
       <CommandBar />
       {children}
     </>

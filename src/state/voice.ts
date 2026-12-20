@@ -5,6 +5,7 @@ import type { PipelineResult } from '../nlp/pipeline.ts';
 import { startListening, transcribeFile, type Listening, type SpeechResult, type SpeechRung } from '../speech/engine.ts';
 import type { Alternative } from '../speech/web-speech.ts';
 import { useCommand } from './command.ts';
+import { withModelFallback } from '../ai/llm.ts';
 
 interface VoiceState {
   status: 'idle' | 'starting' | 'listening' | 'transcribing';
@@ -53,7 +54,8 @@ async function deliver(res: SpeechResult, inBill: boolean) {
     return;
   }
   cmd.setText(res.alternatives[0]!.text);
-  const parsed = await parseAlternatives(res.alternatives, res.rung, inBill);
+  const first = await parseAlternatives(res.alternatives, res.rung, inBill);
+  const parsed = first ? (await withModelFallback(first, inBill)).result : null;
   if (parsed) useCommand.setState({ result: parsed, error: null, seq: useCommand.getState().seq + 1, text: '' });
   useVoice.setState({ status: 'idle', interim: '' });
 }

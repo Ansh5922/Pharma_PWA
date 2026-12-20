@@ -6,8 +6,11 @@ import { useSession } from '../../state/session.ts';
 import { Link } from '../components/Link.tsx';
 import { errorMessage, formatDateTime, formatExpiry, formatINR, formatQtyUnit } from '../format.ts';
 import { toast } from '../toast.ts';
-import { undoOperation } from '../undo.ts';
 import { useDbQuery } from '../useDb.ts';
+import { Dialog } from '../components/Dialog.tsx';
+import { db, type DbResult } from '../../lib/db-client.ts';
+import { newOpId } from '../../lib/ids.ts';
+import { toastWithUndo, undoOperation } from '../undo.ts';
 
 export function BillsPage() {
   const [text, setText] = useState('');
@@ -65,6 +68,7 @@ export function BillViewPage({ id }: { id: number }) {
   const shop = useSession((s) => s.info?.shop) ?? { name: 'Medical store', address: '', gstin: '' };
   const [confirmCancel, setConfirmCancel] = useState(false);
   const [busy, setBusy] = useState(false);
+  const [returning, setReturning] = useState(false);
   if (q.error) return <main className="p-4 text-red-700" role="alert">{q.error}</main>;
   if (q.data === undefined) return <main className="p-4 text-slate-500">Loading…</main>;
   if (q.data === null) return <main className="p-4">Bill not found.</main>;
@@ -106,6 +110,11 @@ export function BillViewPage({ id }: { id: number }) {
         <button type="button" className="btn" disabled={busy} onClick={() => void pdf('share')}>
           Share
         </button>
+        {!bill.cancelled && items.some((it) => it.returned < it.baseQty) && (
+          <button type="button" className="btn" onClick={() => setReturning(true)}>
+            Return items
+          </button>
+        )}
         {!bill.cancelled &&
           (confirmCancel ? (
             <button
@@ -167,7 +176,10 @@ export function BillViewPage({ id }: { id: number }) {
           <tbody>
             {items.map((it) => (
               <tr key={it.id} className="border-t border-slate-100">
-                <td className="py-1">{it.name}</td>
+                <td className="py-1">
+                  {it.name}
+                  {it.returned > 0 && <div className="text-xs text-amber-800" data-testid="returned-note">{it.returned} returned</div>}
+                </td>
                 <td>
                   {it.batchNo} · {formatExpiry(it.expiry)}
                 </td>
@@ -208,6 +220,117 @@ export function BillViewPage({ id }: { id: number }) {
         </dl>
         <p className="mt-4 text-xs text-slate-500">Billed by {bill.userName}. Prices are MRP, inclusive of GST.</p>
       </article>
+      <Dialog open={returning} onClose={() => setReturning(false)} title={`Return items from bill ${bill.billNo}`} wide>
+        {returning && <ReturnForm data={data} onDone={() => setReturning(false)} />}
+      </Dialog>
     </main>
+  );
+}
+
+/** Customer return: stock comes back to the same batch (a "return" movement); refund by cash, UPI or khata credit. */
+function ReturnForm({ data, onDone }: { data: NonNullable<DbResult<'bill'>>; onDone: () => void }) {
+  const userId = useSession((s) => s.userId);
+  const { bill, items } = data;
+  const [qty, setQty] = useState<Record<number, string>>({});
+  const [mode, setMode] = useState<'cash' | 'upi' | 'credit_note'>(bill.customerId && bill.paymentMode === 'credit' ? 'credit_note' : 'cash');
+  const [note, setNote] = useState('');
+  const [opId] = useState(newOpId);
+  const [error, setError] = useState<string | null>(null);
+  const [busy, setBusy] = useState(false);
+  const chosen = items
+    .map((it) => ({ it, n: Number(qty[it.id] ?? '') }))
+    .filter((x) => (qty[x.it.id] ?? '').trim() !== '');
+  const invalid = chosen.find((x) => !Number.isInteger(x.n) || x.n <= 0 || x.n > x.it.baseQty - x.it.returned);
+  const refund = chosen.reduce((s, x) => s + (invalid ? 0 : Math.round((x.it.amountPaise * x.n) / x.it.baseQty)), 0);
+  const submit = async () => {
+    setError(null);
+    if (!userId) return;
+    if (!chosen.length) return setError('Enter how many to return for at least one item.');
+    if (invalid) return setError(`${invalid.it.name}: return a whole number from 1 to ${invalid.it.baseQty - invalid.it.returned}.`);
+    setBusy(true);
+    try {
+      const r = await db.call('customerReturn', opId, { userId, source: 'manual' }, { billId: bill.id, items: chosen.map((x) => ({ billItemId: x.it.id, baseQty: x.n })), refundMode: mode, note });
+      toastWithUndo(`Return saved: stock back on the shelf, refund ${formatINR(r.refundPaise)} (${mode === 'credit_note' ? 'khata credit' : mode.toUpperCase()}).`, opId);
+      onDone();
+    } catch (err) {
+      setError(errorMessage(err));
+    } finally {
+      setBusy(false);
+    }
+  };
+  return (
+    <div className="space-y-3 text-sm">
+      <table className="w-full">
+        <thead className="text-left text-xs text-slate-500 uppercase">
+          <tr>
+            <th className="py-1">Item</th>
+            <th>Batch</th>
+            <th>Sold (base units)</th>
+            <th>Return now</th>
+          </tr>
+        </thead>
+        <tbody>
+          {items.map((it) => {
+            const left = it.baseQty - it.returned;
+            return (
+              <tr key={it.id} className="border-t border-slate-100">
+                <td className="py-1">{it.name}</td>
+                <td>{it.batchNo}</td>
+                <td>
+                  {it.baseQty}
+                  {it.returned ? ` (${it.returned} already returned)` : ''}
+                </td>
+                <td>
+                  <input
+                    className="input w-24"
+                    inputMode="numeric"
+                    aria-label={`Return quantity for ${it.name}`}
+                    disabled={left === 0}
+                    placeholder={left ? `max ${left}` : 'none left'}
+                    value={qty[it.id] ?? ''}
+                    onChange={(e) => setQty((q) => ({ ...q, [it.id]: e.target.value }))}
+                  />
+                </td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+      <div className="flex flex-wrap items-end gap-3">
+        <div>
+          <label className="label" htmlFor="rt-mode">
+            Refund
+          </label>
+          <select id="rt-mode" className="input w-auto" value={mode} onChange={(e) => setMode(e.target.value as typeof mode)}>
+            <option value="cash">Cash</option>
+            <option value="upi">UPI</option>
+            {bill.customerId && <option value="credit_note">Khata credit (reduce dues)</option>}
+          </select>
+        </div>
+        <div className="flex-1">
+          <label className="label" htmlFor="rt-note">
+            Note (optional)
+          </label>
+          <input id="rt-note" className="input" maxLength={200} value={note} onChange={(e) => setNote(e.target.value)} />
+        </div>
+        <div className="text-right">
+          <div className="text-xs text-slate-500">Refund</div>
+          <div className="text-lg font-semibold tabular-nums">{formatINR(refund)}</div>
+        </div>
+      </div>
+      {error && (
+        <p role="alert" className="text-red-700">
+          {error}
+        </p>
+      )}
+      <div className="flex justify-end gap-2">
+        <button type="button" className="btn" onClick={onDone}>
+          Close
+        </button>
+        <button type="button" className="btn btn-primary" disabled={busy} onClick={() => void submit()}>
+          {busy ? 'Saving…' : 'Save return'}
+        </button>
+      </div>
+    </div>
   );
 }

@@ -107,7 +107,7 @@ export interface PipelineResult {
   tokens: string[];
   roles: { token: string; role: TokenRole | 'mention' }[];
   intent: Intent;
-  intentSource: 'rules' | 'default-read' | 'bill-context' | 'none';
+  intentSource: 'rules' | 'default-read' | 'bill-context' | 'llm' | 'none';
   intentScores: { intent: Exclude<Intent, 'NONE'>; score: number; phrases: string[] }[];
   quantity: { parts: QtyPart[]; unitStated: boolean; confident: boolean } | null;
   strength: string[];

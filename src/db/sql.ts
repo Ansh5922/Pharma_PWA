@@ -4,6 +4,9 @@ import { DomainError } from '../domain/errors.ts';
 export type Row = Record<string, SqlValue>;
 export type Params = BindingSpec | undefined;
 
+/** sqlite-wasm throws "statement has no bindable parameters" for an empty array; pass undefined instead. */
+const b = (p: Params): Params => (Array.isArray(p) && p.length === 0 ? undefined : p);
+
 /**
  * Thin synchronous wrapper over the sqlite-wasm OO1 API. The same class runs in the browser
  * DB worker (OPFS-backed) and in Node unit tests (in-memory), so tests exercise production code.
@@ -17,20 +20,20 @@ export class SqlDb {
   }
 
   all<T = Row>(sql: string, params?: Params): T[] {
-    return this.raw.selectObjects(sql, params) as T[];
+    return this.raw.selectObjects(sql, b(params)) as T[];
   }
 
   get<T = Row>(sql: string, params?: Params): T | undefined {
-    return this.raw.selectObject(sql, params) as T | undefined;
+    return this.raw.selectObject(sql, b(params)) as T | undefined;
   }
 
   value<T extends SqlValue = SqlValue>(sql: string, params?: Params): T | undefined {
-    return this.raw.selectValue(sql, params) as T | undefined;
+    return this.raw.selectValue(sql, b(params)) as T | undefined;
   }
 
   /** Integer scalar (COUNT/SUM); NULL → 0. Throws if SQLite hands back a non-safe integer. */
   int(sql: string, params?: Params): number {
-    const v = this.raw.selectValue(sql, params);
+    const v = this.raw.selectValue(sql, b(params));
     if (v === null || v === undefined) return 0;
     const n = typeof v === 'bigint' ? Number(v) : Number(v);
     if (!Number.isSafeInteger(n)) throw new DomainError('INTERNAL', `Expected an integer from: ${sql}`);
@@ -38,7 +41,7 @@ export class SqlDb {
   }
 
   run(sql: string, params?: Params): { changes: number; lastId: number } {
-    this.raw.exec({ sql, bind: params });
+    this.raw.exec({ sql, bind: b(params) });
     return { changes: this.raw.changes(), lastId: Number(this.raw.selectValue('SELECT last_insert_rowid()')) };
   }
 

@@ -20,7 +20,9 @@ export const useRoute = create<RouteState>((set) => ({
     if (opts?.replace) history.replaceState(null, '', url);
     else history.pushState(null, '', url);
     set({ path: url.pathname, search: url.search });
-    window.scrollTo(0, 0);
+    // "/settings#backup": scroll to that section once the page has rendered.
+    if (url.hash) setTimeout(() => document.getElementById(decodeURIComponent(url.hash.slice(1)))?.scrollIntoView({ block: 'start' }), 60);
+    else window.scrollTo(0, 0);
   },
 }));
 

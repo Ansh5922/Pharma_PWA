@@ -3,6 +3,7 @@ import { newOpId } from '../../lib/ids.ts';
 import { db } from '../../lib/db-client.ts';
 import { requestPersistence } from '../../lib/storage.ts';
 import { useSession } from '../../state/session.ts';
+import { RestoreForm } from '../components/BackupSection.tsx';
 
 /** First run: shop details and the owner's PIN. */
 export function SetupPage() {
@@ -88,6 +89,10 @@ export function SetupPage() {
           {busy ? 'Setting up…' : 'Start'}
         </button>
       </form>
+      <details className="card mt-4">
+        <summary className="cursor-pointer text-sm font-medium">Moving from another device? Restore a backup instead</summary>
+        {role === 'leader' && <RestoreForm />}
+      </details>
     </main>
   );
 }

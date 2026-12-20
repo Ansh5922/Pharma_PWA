@@ -24,11 +24,26 @@ const groups: Group[] = [
     match: (f) => f === 'worker.min.js',
   },
   {
-    // LSTM-only cores (we run OEM 1). tesseract.js picks simd / relaxed-simd / plain at runtime.
+    // LSTM-only cores (we run OEM 1). tesseract.js picks simd / relaxed-simd / plain at runtime and
+    // loads only the *.wasm.js file (the wasm is embedded), so the separate .wasm/.js are not copied.
     name: 'tesseract cores',
     from: 'node_modules/tesseract.js-core',
     to: 'public/vendor/tesseract/core',
-    match: (f) => /^tesseract-core(-simd|-relaxedsimd)?-lstm\.(wasm|wasm\.js|js)$/.test(f),
+    match: (f) => /^tesseract-core(-simd|-relaxedsimd)?-lstm\.wasm\.js$/.test(f),
+  },
+  {
+    // English LSTM model (integer "best" weights, 2.9 MB gzipped) — served from this origin, no CDN.
+    name: 'tesseract english',
+    from: 'node_modules/@tesseract.js-data/eng/4.0.0_best_int',
+    to: 'public/vendor/tesseract/lang',
+    match: (f) => f === 'eng.traineddata.gz',
+  },
+  {
+    // ZXing barcode reader for browsers without a native BarcodeDetector (else it loads from a CDN).
+    name: 'zxing reader',
+    from: 'node_modules/zxing-wasm/dist/reader',
+    to: 'public/vendor/zxing',
+    match: (f) => f === 'zxing_reader.wasm',
   },
   {
     // ONNX Runtime for the offline Whisper engine. transformers.js would otherwise load these from

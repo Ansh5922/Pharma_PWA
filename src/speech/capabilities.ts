@@ -1,6 +1,8 @@
 import { create } from 'zustand';
 import { logEvent } from '../lib/log.ts';
 import { WHISPER_MODELS, type WhisperModelKey } from './whisper-models.ts';
+import { LOCAL_LLM } from '../ai/local-llm-models.ts';
+import { OCR_FILES } from '../ocr/ocr-files.ts';
 
 /**
  * Startup capability check. Everything is feature-detected (never browser-sniffed); the
@@ -35,6 +37,12 @@ export interface Capabilities {
   /** Whisper models found in the transformers.js cache. */
   whisper: Record<WhisperModelKey, boolean>;
   languageModel: { api: boolean; text: Availability; image: Availability };
+  /** Optional WebGPU language model files found in the transformers.js cache. */
+  localLlm?: boolean;
+  /** OCR engine + English model stored for offline use. */
+  ocrCached?: boolean;
+  /** Native BarcodeDetector and its formats (otherwise the bundled ZXing reader is used). */
+  barcode?: { native: boolean; formats: string[] };
   wakeLock: boolean;
   mediaRecorder: boolean;
   audioDecode: boolean;
@@ -160,11 +168,41 @@ export async function probeCapabilities(): Promise<Capabilities> {
     },
     whisper: await cachedWhisperModels(),
     languageModel: { api: !!lm, text: lmText, image: lmImage },
+    localLlm: await cachedRepo(LOCAL_LLM.repo),
+    ocrCached: await ocrFilesCached(),
+    barcode: await barcodeSupport(),
     wakeLock: 'wakeLock' in navigator,
     mediaRecorder: typeof MediaRecorder === 'function',
     audioDecode: typeof AudioContext === 'function' || typeof OfflineAudioContext === 'function',
   };
   return caps;
+}
+
+async function cachedRepo(repo: string): Promise<boolean> {
+  if (typeof caches === 'undefined') return false;
+  try {
+    const keys = (await (await caches.open('transformers-cache')).keys()).map((r) => r.url);
+    return keys.some((u) => u.includes(repo) && /\.onnx/.test(u));
+  } catch {
+    return false;
+  }
+}
+
+async function ocrFilesCached(): Promise<boolean> {
+  if (typeof caches === 'undefined') return false;
+  try {
+    for (const u of [OCR_FILES.lang, OCR_FILES.worker]) if (!(await caches.match(new URL(u, location.href).href))) return false;
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+async function barcodeSupport(): Promise<{ native: boolean; formats: string[] }> {
+  const BD = (globalThis as { BarcodeDetector?: { getSupportedFormats?: () => Promise<string[]> } }).BarcodeDetector;
+  if (!BD || typeof BD.getSupportedFormats !== 'function') return { native: false, formats: [] };
+  const formats = await safe(() => BD.getSupportedFormats!(), [] as string[]);
+  return { native: formats.length > 0, formats };
 }
 
 function loadStored(): Capabilities | null {
@@ -194,7 +232,7 @@ export const useCapabilities = create<CapsState>((set, get) => ({
       const caps = await probeCapabilities();
       localStorage.setItem(KEY, JSON.stringify(caps));
       set({ caps, probing: false });
-      logEvent('info', 'caps', `speech local hi=${caps.webSpeech.local['hi-IN']} en=${caps.webSpeech.local['en-IN']}, whisper tiny=${caps.whisper.tiny} base=${caps.whisper.base}, webgpu=${caps.webgpu.adapter}, LM=${caps.languageModel.text}`);
+      logEvent('info', 'caps', `speech local hi=${caps.webSpeech.local['hi-IN']} en=${caps.webSpeech.local['en-IN']}, whisper tiny=${caps.whisper.tiny} base=${caps.whisper.base}, webgpu=${caps.webgpu.adapter}, LM=${caps.languageModel.text}/${caps.languageModel.image}, ocr=${caps.ocrCached}, barcode=${caps.barcode?.native ? 'native' : 'zxing'}`);
       return caps;
     } catch (err) {
       set({ probing: false });

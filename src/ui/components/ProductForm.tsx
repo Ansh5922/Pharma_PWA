@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from 'react';
 import type { ProductRecord } from '../../db/inventory-service.ts';
+import { ScanButton } from './ScanButton.tsx';
 import { GST_RATES } from '../../domain/gst.ts';
 import { UNITS, type Unit } from '../../domain/units.ts';
 import { db } from '../../lib/db-client.ts';
@@ -105,7 +106,13 @@ export function ProductForm({ product, hasStock, onSaved }: { product: ProductRe
           </select>
         </div>
         {text('rack', 'Rack / shelf')}
-        {text('barcode', 'Barcode')}
+        <div>
+          <label className="label" htmlFor="pf-barcode">Barcode</label>
+          <div className="flex gap-2">
+            <input id="pf-barcode" className="input min-w-0 flex-1" inputMode="numeric" value={f.barcode} onChange={(e) => set('barcode', e.target.value)} />
+            <ScanButton label="" onCode={(c) => set('barcode', c.trim())} />
+          </div>
+        </div>
         {text('reorderLevel', `Reorder at (${plural(base.unit, 2)})`, { inputMode: 'numeric' })}
         <label className="flex items-center gap-2 self-end pb-2 text-sm">
           <input type="checkbox" checked={f.active} onChange={(e) => set('active', e.target.checked)} /> Active (shown in billing)

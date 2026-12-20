@@ -3,7 +3,7 @@ import { createJSONStorage, persist } from 'zustand/middleware';
 import type { SpeechLang } from '../speech/capabilities.ts';
 import type { WhisperModelKey } from '../speech/whisper-models.ts';
 
-/** Per-device speech choices (a shop may have one PC with a mic and one without). */
+/** Per-device AI choices (a shop may have one PC with a mic and one without). */
 export interface SpeechSettings {
   lang: SpeechLang;
   /** Which installed Whisper model the offline rung uses. */
@@ -20,6 +20,10 @@ export interface SpeechSettings {
   /** Optional wake phrase; only with on-device recognition and only while the tab is visible. */
   wakeEnabled: boolean;
   wakePhrase: string;
+  /** Optional small WebGPU language model (rung 2). Off by default; user downloads it. */
+  localLlm: boolean;
+  /** Use the browser's built-in model (if it accepts images) as a second invoice reader. */
+  ocrSecondReader: boolean;
   set: (patch: Partial<Omit<SpeechSettings, 'set'>>) => void;
 }
 
@@ -33,6 +37,8 @@ export const useSpeechSettings = create<SpeechSettings>()(
       shopMode: false,
       wakeEnabled: false,
       wakePhrase: 'suniye',
+      localLlm: false,
+      ocrSecondReader: true,
       set: (patch) => set(patch),
     }),
     { name: 'cv.speech.v1', storage: createJSONStorage(() => localStorage) },

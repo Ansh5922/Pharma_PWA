@@ -33,3 +33,11 @@ export function formatBytes(n: number | null): string {
   if (n < 1024 ** 3) return `${(n / 1024 ** 2).toFixed(1)} MB`;
   return `${(n / 1024 ** 3).toFixed(2)} GB`;
 }
+
+/** Below this much free quota, warn: the database needs room to write, models are large. */
+export const LOW_STORAGE_BYTES = 200 * 1024 ** 2;
+
+export function lowStorage(usage: number | null, quota: number | null): boolean {
+  if (usage === null || quota === null || quota === 0) return false;
+  return quota - usage < LOW_STORAGE_BYTES || usage / quota > 0.9;
+}

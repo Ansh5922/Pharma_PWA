@@ -5,6 +5,8 @@ import { clearLog, getLog, subscribeLog, type LogLevel } from '../../lib/log.ts'
 import { formatBytes, requestPersistence, storageInfo, type StorageInfo } from '../../lib/storage.ts';
 import { useSession } from '../../state/session.ts';
 import { AiSection } from '../components/AiSection.tsx';
+import { BackupSection } from '../components/BackupSection.tsx';
+import { Link } from '../components/Link.tsx';
 import { UsersSection } from '../components/UsersSection.tsx';
 
 export function SettingsPage() {
@@ -14,6 +16,7 @@ export function SettingsPage() {
       <AiSection />
       <UsersSection />
       <IntegritySection />
+      <BackupSection />
       <StorageSection />
       <LogSection />
       <AboutSection />
@@ -48,6 +51,9 @@ function IntegritySection() {
       <button type="button" className="btn btn-primary mt-3" onClick={run} disabled={busy} data-testid="verify-chain">
         {busy ? 'Checking…' : 'Verify audit chain'}
       </button>
+      <Link href="/audit" className="btn mt-3 ml-2">
+        Open audit log
+      </Link>
       {error && <p role="alert" className="mt-2 text-sm text-red-700">{error}</p>}
       {chain && (
         <p className="mt-2 text-sm" role="status" data-testid="chain-result">

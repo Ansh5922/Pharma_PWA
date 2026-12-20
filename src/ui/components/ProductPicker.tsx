@@ -11,6 +11,7 @@ import type { SearchHit } from "../../nlp/product-index.ts";
 import { formatMrp, stockText } from "../format.ts";
 import { toast } from "../toast.ts";
 import { DictateButton } from "./DictateButton.tsx";
+import { ScanButton } from "./ScanButton.tsx";
 
 interface Props {
   onPick: (p: ProductListRow) => void;
@@ -79,6 +80,15 @@ export function ProductPicker({
     setResult({ q: "", hits: [] });
   };
 
+  const byBarcode = async (code: string) => {
+    const p = await db.call("productByBarcode", code);
+    if (p) pick(p);
+    else {
+      setText("");
+      toast.error(`No product has barcode ${code}. Add it on the product's page (Edit product → Barcode).`);
+    }
+  };
+
   const onKeyDown = async (e: KeyboardEvent<HTMLInputElement>) => {
     if (e.key === "ArrowDown" && open) {
       e.preventDefault();
@@ -91,12 +101,7 @@ export function ProductPicker({
     } else if (e.key === "Enter") {
       e.preventDefault();
       if (BARCODE.test(q)) {
-        const p = await db.call("productByBarcode", q);
-        if (p) pick(p);
-        else
-          toast.error(
-            `No product has barcode ${q}. Add it on the product's page.`,
-          );
+        await byBarcode(q);
         return;
       }
       const hit = hits[active];
@@ -133,6 +138,7 @@ export function ProductPicker({
           onKeyDown={(e) => void onKeyDown(e)}
         />
         <DictateButton label={`${label} by voice`} onText={setText} />
+        <ScanButton label="" onCode={(c) => void byBarcode(c.trim())} />
       </div>
       {open && (
         <ul

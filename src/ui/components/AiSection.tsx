@@ -13,6 +13,7 @@ import { useSpeechSettings } from '../../state/speech-settings.ts';
 import { errorMessage } from '../format.ts';
 import { toast } from '../toast.ts';
 import { Dialog } from './Dialog.tsx';
+import { AiTaskRows, LanguageModelBlock, OcrBlock } from './AiExtras.tsx';
 
 const LANG_LABEL: Record<SpeechLang, string> = { 'hi-IN': 'Hindi / Hinglish (hi-IN)', 'en-IN': 'English, India (en-IN)' };
 const AVAIL: Record<Availability, string> = {
@@ -116,17 +117,7 @@ export function AiSection() {
             <td className="py-1">Speech to text</td>
             <td data-testid="active-speech-rung">{RUNG_LABEL[active]}</td>
           </tr>
-          <tr className="border-t border-slate-100">
-            <td className="py-1">Language model (helper)</td>
-            <td>
-              {caps?.languageModel.text === 'available' ? 'Chrome built-in model available (used from P5)' : 'None — the app works fully without it'}
-              {caps && caps.languageModel.text !== 'available' && caps.languageModel.api && ` (built-in model: ${AVAIL[caps.languageModel.text]})`}
-            </td>
-          </tr>
-          <tr className="border-t border-slate-100">
-            <td className="py-1">Invoice reading (OCR)</td>
-            <td>Tesseract in this browser (from P5){caps?.languageModel.image === 'available' ? ' + built-in model as a second reader' : ''}</td>
-          </tr>
+          <AiTaskRows />
         </tbody>
       </table>
 
@@ -258,6 +249,9 @@ export function AiSection() {
           </div>
         )}
       </div>
+
+      <LanguageModelBlock />
+      <OcrBlock />
 
       <div className="rounded border border-slate-200 p-3 text-sm">
         <h3 className="font-medium">Shop mode and wake phrase</h3>

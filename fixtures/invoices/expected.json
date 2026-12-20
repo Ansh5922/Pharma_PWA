@@ -1,0 +1,582 @@
+{
+ "generated": "scripts/gen-invoices.ts",
+ "note": "Synthetic invoices; amounts exclude GST per row, total includes GST.",
+ "invoices": [
+  {
+   "id": "inv-01",
+   "images": [
+    {
+     "file": "inv-01-clean.png",
+     "variant": "clean"
+    },
+    {
+     "file": "inv-01-skewed.jpg",
+     "variant": "skewed"
+    }
+   ],
+   "supplier": "SHARMA PHARMA DISTRIBUTORS",
+   "gstin": "27AAKFS4321M1ZV",
+   "invoiceNo": "SPD/26/4471",
+   "invoiceDate": "2026-11-14",
+   "totalPaise": 535000,
+   "rows": [
+    {
+     "sku": "DOLO-650",
+     "printedName": "DOLO 650 TAB",
+     "pack": "15'S",
+     "unit": "strip",
+     "batchNo": "DOBS3021",
+     "expiry": "2028-09",
+     "qty": 20,
+     "free": 0,
+     "mrpPaise": 3360,
+     "ratePaise": 2410,
+     "discountBp": 0,
+     "gstRate": 5,
+     "amountPaise": 48200,
+     "correctAmountPaise": 48200
+    },
+    {
+     "sku": "PAN-40",
+     "printedName": "PAN 40 TAB",
+     "pack": "15'S",
+     "unit": "strip",
+     "batchNo": "PN40K118",
+     "expiry": "2029-02",
+     "qty": 10,
+     "free": 0,
+     "mrpPaise": 15550,
+     "ratePaise": 9875,
+     "discountBp": 500,
+     "gstRate": 5,
+     "amountPaise": 93812,
+     "correctAmountPaise": 93812
+    },
+    {
+     "sku": "AZITHRAL-500",
+     "printedName": "AZITHRAL 500 TAB",
+     "pack": "3'S",
+     "unit": "strip",
+     "batchNo": "AZ5T0921",
+     "expiry": "2028-06",
+     "qty": 6,
+     "free": 0,
+     "mrpPaise": 11950,
+     "ratePaise": 8240,
+     "discountBp": 0,
+     "gstRate": 5,
+     "amountPaise": 49440,
+     "correctAmountPaise": 49440
+    },
+    {
+     "sku": "TELMA-40",
+     "printedName": "TELMA 40 TAB",
+     "pack": "15'S",
+     "unit": "strip",
+     "batchNo": "TLM24071",
+     "expiry": "2029-11",
+     "qty": 15,
+     "free": 2,
+     "mrpPaise": 24100,
+     "ratePaise": 15830,
+     "discountBp": 0,
+     "gstRate": 5,
+     "amountPaise": 237450,
+     "correctAmountPaise": 237450
+    },
+    {
+     "sku": "ALLEGRA-120",
+     "printedName": "ALLEGRA 120 TAB",
+     "pack": "10'S",
+     "unit": "strip",
+     "batchNo": "ALG7Q552",
+     "expiry": "2028-12",
+     "qty": 5,
+     "free": 0,
+     "mrpPaise": 22800,
+     "ratePaise": 16125,
+     "discountBp": 0,
+     "gstRate": 5,
+     "amountPaise": 80625,
+     "correctAmountPaise": 80625
+    }
+   ],
+   "expectFlags": {}
+  },
+  {
+   "id": "inv-02",
+   "images": [
+    {
+     "file": "inv-02-clean.png",
+     "variant": "clean"
+    },
+    {
+     "file": "inv-02-skewed.jpg",
+     "variant": "skewed"
+    }
+   ],
+   "supplier": "SHREE GANESH MEDICAL AGENCIES",
+   "gstin": "23ABMPG7788Q1ZP",
+   "invoiceNo": "GMA-10938",
+   "invoiceDate": "2026-12-02",
+   "totalPaise": 449000,
+   "rows": [
+    {
+     "sku": "MONTAIR-LC",
+     "printedName": "MONTAIR LC TAB",
+     "pack": "15'S",
+     "unit": "strip",
+     "batchNo": "MLC6602",
+     "expiry": "2028-08",
+     "qty": 10,
+     "free": 0,
+     "mrpPaise": 24570,
+     "ratePaise": 17200,
+     "discountBp": 0,
+     "gstRate": 5,
+     "amountPaise": 172000,
+     "correctAmountPaise": 172000
+    },
+    {
+     "sku": "SHELCAL-500",
+     "printedName": "SHELCAL 500 TAB",
+     "pack": "15'S",
+     "unit": "strip",
+     "batchNo": "SH5B2234",
+     "expiry": "2029-04",
+     "qty": 8,
+     "free": 0,
+     "mrpPaise": 13200,
+     "ratePaise": 9240,
+     "discountBp": 0,
+     "gstRate": 5,
+     "amountPaise": 73920,
+     "correctAmountPaise": 73920
+    },
+    {
+     "sku": "BECOSULES",
+     "printedName": "BECOSULES CAP",
+     "pack": "20'S",
+     "unit": "strip",
+     "batchNo": "BCS1187",
+     "expiry": "2028-03",
+     "qty": 12,
+     "free": 0,
+     "mrpPaise": 4820,
+     "ratePaise": 3370,
+     "discountBp": 0,
+     "gstRate": 5,
+     "amountPaise": 40440,
+     "correctAmountPaise": 40440
+    },
+    {
+     "sku": "OMEZ-20",
+     "printedName": "OMEZ 20 CAP",
+     "pack": "20'S",
+     "unit": "strip",
+     "batchNo": "OMZ90A4",
+     "expiry": "2029-07",
+     "qty": 10,
+     "free": 0,
+     "mrpPaise": 6900,
+     "ratePaise": 4750,
+     "discountBp": 0,
+     "gstRate": 5,
+     "amountPaise": 47500,
+     "correctAmountPaise": 47500
+    },
+    {
+     "sku": "ECOSPRIN-75",
+     "printedName": "ECOSPRIN 75 TAB",
+     "pack": "14'S",
+     "unit": "strip",
+     "batchNo": "EC75L330",
+     "expiry": "2028-10",
+     "qty": 30,
+     "free": 0,
+     "mrpPaise": 560,
+     "ratePaise": 385,
+     "discountBp": 0,
+     "gstRate": 5,
+     "amountPaise": 11550,
+     "correctAmountPaise": 11550
+    },
+    {
+     "sku": "GLYCOMET-500",
+     "printedName": "GLYCOMET 500 TAB",
+     "pack": "20'S",
+     "unit": "strip",
+     "batchNo": "GLY2251",
+     "expiry": "2029-01",
+     "qty": 20,
+     "free": 0,
+     "mrpPaise": 3490,
+     "ratePaise": 2400,
+     "discountBp": 0,
+     "gstRate": 5,
+     "amountPaise": 48000,
+     "correctAmountPaise": 48000
+    },
+    {
+     "sku": "COMBIFLAM",
+     "printedName": "COMBIFLAM TAB",
+     "pack": "20'S",
+     "unit": "strip",
+     "batchNo": "CBF8812",
+     "expiry": "2028-05",
+     "qty": 10,
+     "free": 0,
+     "mrpPaise": 4950,
+     "ratePaise": 3420,
+     "discountBp": 0,
+     "gstRate": 5,
+     "amountPaise": 34200,
+     "correctAmountPaise": 34200
+    }
+   ],
+   "expectFlags": {}
+  },
+  {
+   "id": "inv-03",
+   "images": [
+    {
+     "file": "inv-03-clean.png",
+     "variant": "clean"
+    },
+    {
+     "file": "inv-03-skewed.jpg",
+     "variant": "skewed"
+    }
+   ],
+   "supplier": "NEW LIFE PHARMA",
+   "gstin": "27AACFN5566L1ZT",
+   "invoiceNo": "NLP/1182",
+   "invoiceDate": "2026-10-21",
+   "totalPaise": 243000,
+   "rows": [
+    {
+     "sku": "ASCORIL-LS",
+     "printedName": "ASCORIL LS SYP",
+     "pack": "1 BTL",
+     "unit": "bottle",
+     "batchNo": "ASL4419",
+     "expiry": "2028-01",
+     "qty": 12,
+     "free": 1,
+     "mrpPaise": 12800,
+     "ratePaise": 8800,
+     "discountBp": 0,
+     "gstRate": 5,
+     "amountPaise": 105600,
+     "correctAmountPaise": 105600
+    },
+    {
+     "sku": "LIV-52",
+     "printedName": "LIV 52 TAB",
+     "pack": "100'S",
+     "unit": "bottle",
+     "batchNo": "LV52H07",
+     "expiry": "2029-06",
+     "qty": 4,
+     "free": 0,
+     "mrpPaise": 19000,
+     "ratePaise": 13680,
+     "discountBp": 200,
+     "gstRate": 5,
+     "amountPaise": 53626,
+     "correctAmountPaise": 53626
+    },
+    {
+     "sku": "VOLINI-GEL",
+     "printedName": "VOLINI GEL GEL",
+     "pack": "1 TUBE",
+     "unit": "tube",
+     "batchNo": "VG30T19",
+     "expiry": "2028-11",
+     "qty": 6,
+     "free": 0,
+     "mrpPaise": 17200,
+     "ratePaise": 12040,
+     "discountBp": 0,
+     "gstRate": 5,
+     "amountPaise": 72240,
+     "correctAmountPaise": 72240
+    }
+   ],
+   "expectFlags": {}
+  },
+  {
+   "id": "inv-04",
+   "images": [
+    {
+     "file": "inv-04-clean.png",
+     "variant": "clean"
+    },
+    {
+     "file": "inv-04-skewed.jpg",
+     "variant": "skewed"
+    }
+   ],
+   "supplier": "BALAJI MEDICOS WHOLESALE",
+   "gstin": "08AAGFB9012C1ZV",
+   "invoiceNo": "BMW/26-27/0815",
+   "invoiceDate": "2026-12-11",
+   "totalPaise": 498000,
+   "rows": [
+    {
+     "sku": "CROCIN-ADVANCE",
+     "printedName": "CROCIN ADVANCE TAB",
+     "pack": "15'S",
+     "unit": "strip",
+     "batchNo": "CRA5510",
+     "expiry": "2028-07",
+     "qty": 25,
+     "free": 0,
+     "mrpPaise": 2580,
+     "ratePaise": 1790,
+     "discountBp": 0,
+     "gstRate": 5,
+     "amountPaise": 44750,
+     "correctAmountPaise": 44750
+    },
+    {
+     "sku": "AUGMENTIN-625-DUO",
+     "printedName": "AUGMENTIN 625 DUO TAB",
+     "pack": "10'S",
+     "unit": "strip",
+     "batchNo": "AUG62K3",
+     "expiry": "2028-04",
+     "qty": 5,
+     "free": 0,
+     "mrpPaise": 22350,
+     "ratePaise": 16400,
+     "discountBp": 0,
+     "gstRate": 5,
+     "amountPaise": 82000,
+     "correctAmountPaise": 82000
+    },
+    {
+     "sku": "CETZINE",
+     "printedName": "CETZINE TAB",
+     "pack": "10'S",
+     "unit": "strip",
+     "batchNo": "CTZ0921",
+     "expiry": "2029-03",
+     "qty": 20,
+     "free": 0,
+     "mrpPaise": 2130,
+     "ratePaise": 1460,
+     "discountBp": 0,
+     "gstRate": 5,
+     "amountPaise": 29200,
+     "correctAmountPaise": 29200
+    },
+    {
+     "sku": "ZINCOVIT",
+     "printedName": "ZINCOVIT TAB",
+     "pack": "15'S",
+     "unit": "strip",
+     "batchNo": "ZV15X88",
+     "expiry": "2028-12",
+     "qty": 10,
+     "free": 0,
+     "mrpPaise": 11000,
+     "ratePaise": 7650,
+     "discountBp": 0,
+     "gstRate": 5,
+     "amountPaise": 76500,
+     "correctAmountPaise": 76500
+    },
+    {
+     "sku": "DYTOR-10",
+     "printedName": "DYTOR 10 TAB",
+     "pack": "15'S",
+     "unit": "strip",
+     "batchNo": "DY10B41",
+     "expiry": "2029-05",
+     "qty": 8,
+     "free": 0,
+     "mrpPaise": 16800,
+     "ratePaise": 11820,
+     "discountBp": 0,
+     "gstRate": 5,
+     "amountPaise": 94560,
+     "correctAmountPaise": 94560
+    },
+    {
+     "sku": "AMLONG-5",
+     "printedName": "AMLONG 5 TAB",
+     "pack": "15'S",
+     "unit": "strip",
+     "batchNo": "AML5Z27",
+     "expiry": "2028-09",
+     "qty": 15,
+     "free": 0,
+     "mrpPaise": 3960,
+     "ratePaise": 2770,
+     "discountBp": 0,
+     "gstRate": 5,
+     "amountPaise": 41550,
+     "correctAmountPaise": 41550
+    },
+    {
+     "sku": "MOX-500",
+     "printedName": "MOX 500 CAP",
+     "pack": "10'S",
+     "unit": "strip",
+     "batchNo": "MX5C602",
+     "expiry": "2028-02",
+     "qty": 10,
+     "free": 0,
+     "mrpPaise": 8900,
+     "ratePaise": 6230,
+     "discountBp": 0,
+     "gstRate": 5,
+     "amountPaise": 62300,
+     "correctAmountPaise": 62300
+    },
+    {
+     "sku": "CALPOL-650",
+     "printedName": "CALPOL 650 TAB",
+     "pack": "15'S",
+     "unit": "strip",
+     "batchNo": "CP65N12",
+     "expiry": "2029-08",
+     "qty": 20,
+     "free": 0,
+     "mrpPaise": 3100,
+     "ratePaise": 2170,
+     "discountBp": 0,
+     "gstRate": 5,
+     "amountPaise": 43400,
+     "correctAmountPaise": 43400
+    }
+   ],
+   "expectFlags": {}
+  },
+  {
+   "id": "inv-05",
+   "images": [
+    {
+     "file": "inv-05-clean.png",
+     "variant": "clean"
+    },
+    {
+     "file": "inv-05-skewed.jpg",
+     "variant": "skewed"
+    }
+   ],
+   "supplier": "KRISHNA DRUG HOUSE",
+   "gstin": "09AAHFK3344D1ZI",
+   "invoiceNo": "KDH/7731",
+   "invoiceDate": "2026-12-15",
+   "totalPaise": 355000,
+   "rows": [
+    {
+     "sku": "DOLO-650",
+     "printedName": "DOLO 650 TAB",
+     "pack": "15'S",
+     "unit": "strip",
+     "batchNo": "DOL7781",
+     "expiry": "2029-01",
+     "qty": 10,
+     "free": 0,
+     "mrpPaise": 3360,
+     "ratePaise": 2410,
+     "discountBp": 0,
+     "gstRate": 5,
+     "amountPaise": 29100,
+     "correctAmountPaise": 24100
+    },
+    {
+     "sku": "PAN-40",
+     "printedName": "PAN 40 TAB",
+     "pack": "15'S",
+     "unit": "strip",
+     "batchNo": "PNX0313",
+     "expiry": "2025-08",
+     "qty": 5,
+     "free": 0,
+     "mrpPaise": 15550,
+     "ratePaise": 9875,
+     "discountBp": 0,
+     "gstRate": 5,
+     "amountPaise": 49375,
+     "correctAmountPaise": 49375
+    },
+    {
+     "sku": "TELMA-40",
+     "printedName": "TELMA 40 TAB",
+     "pack": "15'S",
+     "unit": "strip",
+     "batchNo": "TLM5520",
+     "expiry": "2028-10",
+     "qty": 6,
+     "free": 0,
+     "mrpPaise": 24100,
+     "ratePaise": 15830,
+     "discountBp": 0,
+     "gstRate": 5,
+     "amountPaise": 94980,
+     "correctAmountPaise": 94980
+    },
+    {
+     "sku": "MONTAIR-LC",
+     "printedName": "MONTAIR LC TAB",
+     "pack": "15'S",
+     "unit": "strip",
+     "batchNo": "MLC7140",
+     "expiry": "2029-02",
+     "qty": 4,
+     "free": 0,
+     "mrpPaise": 24570,
+     "ratePaise": 17200,
+     "discountBp": 300,
+     "gstRate": 5,
+     "amountPaise": 66736,
+     "correctAmountPaise": 66736
+    },
+    {
+     "sku": "OMEZ-20",
+     "printedName": "OMEZ 20 CAP",
+     "pack": "20'S",
+     "unit": "strip",
+     "batchNo": "OMZ1209",
+     "expiry": "2028-08",
+     "qty": 10,
+     "free": 0,
+     "mrpPaise": 6900,
+     "ratePaise": 4750,
+     "discountBp": 0,
+     "gstRate": 5,
+     "amountPaise": 47500,
+     "correctAmountPaise": 47500
+    },
+    {
+     "sku": "SHELCAL-500",
+     "printedName": "SHELCAL 500 TAB",
+     "pack": "15'S",
+     "unit": "strip",
+     "batchNo": "SH5C7781",
+     "expiry": "2029-09",
+     "qty": 6,
+     "free": 0,
+     "mrpPaise": 13200,
+     "ratePaise": 9240,
+     "discountBp": 0,
+     "gstRate": 5,
+     "amountPaise": 55440,
+     "correctAmountPaise": 55440
+    }
+   ],
+   "expectFlags": {
+    "DOL7781": [
+     "amount"
+    ],
+    "PNX0313": [
+     "expiry"
+    ]
+   }
+  }
+ ]
+}
